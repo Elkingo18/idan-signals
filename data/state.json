@@ -3,12 +3,12 @@
  "wallet": {
   "start": 1000.0,
   "cash": 787.1369816654638,
-  "equity": 1209.39,
+  "equity": 1229.17,
   "realized_pnl": 221.67,
-  "open_pnl": -0.34,
+  "open_pnl": 19.43,
   "peak_equity": 1279.92,
   "max_dd_pct": -12.41,
-  "return_pct": 20.94,
+  "return_pct": 22.92,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -28,7 +28,7 @@
    "t2": 3700.99,
    "opened": "2026-11-28T02:12:48.588949+02:00",
    "opened_day": "2026-11-28",
-   "risk_open": 20.24,
+   "risk_open": 40.02,
    "fees": 0.0,
    "half_done": false,
    "be_moved": false,
@@ -42,7 +42,7 @@
     "regime_ok": false,
     "notional": 8451.58
    },
-   "last": 3674.6001,
+   "last": 3683.2,
    "margin": 422.6
   }
  ],
@@ -3948,10 +3948,10 @@
     "pivot_high": 10.72,
     "rvol": 0.58,
     "above_ma50_pct": 2.76,
-    "shares": 39,
-    "notional": 418.08,
-    "risk_dollars": 15.7,
-    "risk_pct_actual": 1.3,
+    "shares": 40,
+    "notional": 428.8,
+    "risk_dollars": 16.1,
+    "risk_pct_actual": 1.31,
     "stretch_target": 12.86,
     "score": 57,
     "news": [
@@ -4007,10 +4007,10 @@
     "pivot_high": 9.01,
     "rvol": 0.46,
     "above_ma50_pct": 21.93,
-    "shares": 46,
-    "notional": 414.46,
-    "risk_dollars": 23.61,
-    "risk_pct_actual": 1.95,
+    "shares": 47,
+    "notional": 423.47,
+    "risk_dollars": 24.13,
+    "risk_pct_actual": 1.96,
     "stretch_target": 10.81,
     "score": 50,
     "news": [
@@ -4053,25 +4053,25 @@
    {
     "kind": "gold",
     "ticker": "XAUUSD",
-    "side": "long",
-    "state": "BUY_NOW",
-    "pattern": "פולבק לגל",
-    "price": 3674.6,
-    "entry": 3674.6,
-    "stop": 3665.8,
-    "t1": 3687.79,
-    "t2": 3700.99,
+    "side": "short",
+    "state": "WATCH_SELL",
+    "pattern": "המשך מגמה ↓",
+    "price": 3683.2,
+    "entry": 3683.2,
+    "stop": 3689.9,
+    "t1": 3673.19,
+    "t2": 3663.17,
     "rr1": 1.5,
-    "atr": 5.86,
-    "rsi": 68.6,
-    "vwap": 3658.91,
-    "stop_pct": 0.24,
-    "ounces": 2.3,
-    "notional": 8451.58,
-    "margin": 422.58,
-    "risk_dollars": 20.24,
-    "shares": 2.3,
-    "score": 56,
+    "atr": 4.45,
+    "rsi": 49.4,
+    "vwap": 3685.04,
+    "stop_pct": 0.18,
+    "ounces": 2.33,
+    "notional": 8581.86,
+    "margin": 429.09,
+    "risk_dollars": 15.61,
+    "shares": 2.33,
+    "score": 51,
     "news": [],
     "regime_ok": false
    }
@@ -5445,6 +5445,10 @@
   [
    "2026-11-28",
    1209.39
+  ],
+  [
+   "2026-11-30",
+   1229.17
   ]
  ],
  "cooldown": {},
@@ -5553,12 +5557,12 @@
    }
   ],
   "boss": {
-   "day": "2026-11-28",
+   "day": "2026-11-30",
    "name": "👹 בוס היום",
-   "target": 96.78,
-   "legend": 241.95,
-   "done": -0.34,
-   "base": 1209.73,
+   "target": 98.33,
+   "legend": 245.83,
+   "done": 0.0,
+   "base": 1229.17,
    "pct": 0,
    "pct_legend": 0,
    "beaten": false,
@@ -5572,9 +5576,9 @@
   "daily_stop_hit": false,
   "weekly_stop_hit": false,
   "day_pnl": 0.0,
-  "week_pnl": -21.01,
-  "daily_limit": -72.56,
-  "weekly_limit": -145.13
+  "week_pnl": 0,
+  "daily_limit": -73.75,
+  "weekly_limit": -147.5
  },
  "log": [
   {
@@ -5911,28 +5915,22 @@
  },
  "periods": {
   "day": 0,
-  "week": 2.31,
-  "month": 33.46,
-  "quarter": 13.4,
+  "week": -21.01,
+  "month": 46.03,
+  "quarter": 21.09,
   "half": 221.67,
   "year": 221.67,
   "two_year": 221.67,
   "all": 221.67,
   "all_pct": 22.17
  },
- "rejected": [
-  {
-   "ticker": "XAUUSD",
-   "kind": "gold",
-   "why": "already_open"
-  }
- ],
- "updated_utc": "2026-11-28T03:22:31.667033+00:00",
- "updated_israel": "2026-11-28 05:22",
+ "rejected": [],
+ "updated_utc": "2026-11-30T09:49:12.900405+00:00",
+ "updated_israel": "2026-11-30 11:49",
  "market": {
   "open": false,
-  "et": "22:22",
-  "il": "05:22"
+  "et": "04:49",
+  "il": "11:49"
  },
  "stats": {
   "trades": 134,
@@ -5948,8 +5946,8 @@
   "close_all": false
  },
  "day_open": {
-  "date": "2026-11-28",
-  "equity": 1209.73
+  "date": "2026-11-30",
+  "equity": 1229.17
  },
  "universe_view": [
   {
@@ -7059,12 +7057,12 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 937,
+   "bars": 718,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3674.6,
+   "last_price": 3683.2,
    "signals": 1,
-   "today_trades": 1,
+   "today_trades": 0,
    "health": {
     "n": 20,
     "exp": 3.84,
@@ -7084,11 +7082,11 @@
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
    "open": 1,
-   "heat": 20.24,
+   "heat": 40.02,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 1
+    "blocked": 0
    }
   },
   "news": {
@@ -7097,7 +7095,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 16,
    "covered": 2,
-   "updated": "2026-11-28 05:22"
+   "updated": "2026-11-30 11:49"
   }
  },
  "gold_today": {
@@ -7581,10 +7579,10 @@
     "dir": "pos",
     "tag": null,
     "sources": 1,
-    "title": "I Tested More Than 100 Trading Strategies With AI. Most Of Them Failed, And The Reasons Why Were More Interesting Than The Winners",
-    "url": "https://finance.yahoo.com/markets/options/articles/tested-more-100-trading-strategies-171507159.html",
-    "src": "Benzinga",
-    "time": "2026-11-27 17:15",
+    "title": "IonQ Revenue Surges 336%. Has The Quantum Computing Revolution Arrived?",
+    "url": "https://247wallst.com/investing/2026/11/29/ionq-revenue-surges-336-has-the-quantum-computing-revolution-arrived/",
+    "src": "24/7 Wall St.",
+    "time": "2026-11-29 17:05",
     "about": "שוק"
    },
    {
@@ -7592,10 +7590,21 @@
     "dir": "pos",
     "tag": null,
     "sources": 1,
-    "title": "SoFi’s 500-Stock ETF Doesn’t Weight Strictly by Size. SFY Tilts America’s Biggest Companies Toward Growth",
-    "url": "https://247wallst.com/investing/etf/2026/11/27/sofis-500-stock-etf-doesnt-weight-strictly-by-size-sfy-tilts-americas-biggest-companies-toward-growth/",
+    "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as ",
+    "url": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/",
     "src": "24/7 Wall St.",
-    "time": "2026-11-27 15:32",
+    "time": "2026-11-29 02:18",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · חוזה או הזמנה חדשה · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": "חוזה",
+    "sources": 1,
+    "title": "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made",
+    "url": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/",
+    "src": "24/7 Wall St.",
+    "time": "2026-11-29 18:32",
     "about": "שוק"
    },
    {
@@ -7603,10 +7612,21 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback — VZ, ANT, ADBE, TSLA In Focus",
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK",
+    "title": "Jordi Visser Expects a “V Bottom” for Stocks, Not a Long Slump",
+    "url": "https://247wallst.com/investing/2026/11/29/jordi-visser-expects-a-v-bottom-for-stocks-not-a-long-slump/",
+    "src": "24/7 Wall St.",
+    "time": "2026-11-29 17:17",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
+    "dir": "pos",
+    "tag": null,
+    "sources": 1,
+    "title": "Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag",
+    "url": "https://stocktwits.com/news-articles/markets/equity/consumer-et-fs-wrapped-up-a-green-week-as-anf-kss-dks-lead-gains-urbn-bj-mtn-lag/cNR4etSR9FB",
     "src": "Stocktwits",
-    "time": "2026-11-27 21:29",
+    "time": "2026-11-30 08:44",
     "about": "שוק"
    },
    {
@@ -7614,21 +7634,10 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Fidelity Counted 654,000 401(k) Millionaires in the Third Quarter of 2025, Up From 544,000 a Year Earlier",
-    "url": "https://247wallst.com/personal-finance/2026/11/27/fidelity-counted-654000-401k-millionaires-in-the-third-quarter-of-2025-up-from-544000-a-year-earlier/",
-    "src": "24/7 Wall St.",
-    "time": "2026-11-27 19:03",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
-    "tag": null,
-    "sources": 1,
-    "title": "Exchange-Traded Funds Higher as US Equities Advance in Friday Trading",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-172712881.html",
-    "src": "MT Newswires",
-    "time": "2026-11-27 17:27",
+    "title": "‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks",
+    "url": "https://finance.yahoo.com/technology/articles/another-moment-truth-dan-ives-040953085.html",
+    "src": "Benzinga",
+    "time": "2026-11-30 04:09",
     "about": "שוק"
    },
    {
@@ -7636,35 +7645,24 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Stock Market Today: Markets Off to a Strong Black Friday Start",
-    "url": "https://247wallst.com/investing/2026/11/27/stock-market-today-markets-off-to-a-strong-black-friday-start/",
-    "src": "24/7 Wall St.",
-    "time": "2026-11-27 15:03",
+    "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe",
+    "url": "https://www.investors.com/news/coreweave-nebius-nasdaq-100-reconstitution-nvidia-anthropic-gm-strategy/?src=A00220&yptr=yahoo",
+    "src": "Investor's Business Daily",
+    "time": "2026-11-29 14:02",
     "about": "שוק"
    },
    {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
+    "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
+    "dir": "neg",
     "tag": null,
     "sources": 1,
-    "title": "Precious Metals Rally as AI Trade Revives Risk Appetite",
-    "url": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98?siteid=yhoof2&yptr=yahoo",
-    "src": "The Wall Street Journal",
-    "time": "2026-11-27 20:20",
-    "about": "זהב"
-   },
-   {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
-    "tag": null,
-    "sources": 1,
-    "title": "Ora Banda Mining And 2 Australian Growth Stocks To Watch",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/ora-banda-mining-2-australian-191024613.html",
-    "src": "Simply Wall St.",
-    "time": "2026-11-27 19:10",
+    "title": "Strive Executive Says Bitcoin’s Fixed Supply Makes It Irreplaceable: Predicts 2030s ‘Bewilderment’ Over Today’s Prices",
+    "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/strive-executive-says-bitcoin-s-fixed-supply-makes-it-irreplaceable-predicts-2030s-bewilderment-over-today-s-prices/cNR4JOeR9F9",
+    "src": "Stocktwits",
+    "time": "2026-11-30 09:02",
     "about": "זהב"
    }
   ],
-  "updated": "2026-11-28 05:22"
+  "updated": "2026-11-30 11:49"
  }
 }
