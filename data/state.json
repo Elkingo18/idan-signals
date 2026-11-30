@@ -3,12 +3,12 @@
  "wallet": {
   "start": 1000.0,
   "cash": 787.1369816654638,
-  "equity": 1229.17,
+  "equity": 1219.97,
   "realized_pnl": 221.67,
-  "open_pnl": 19.43,
+  "open_pnl": 10.23,
   "peak_equity": 1279.92,
   "max_dd_pct": -12.41,
-  "return_pct": 22.92,
+  "return_pct": 22.0,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -28,7 +28,7 @@
    "t2": 3700.99,
    "opened": "2026-11-28T02:12:48.588949+02:00",
    "opened_day": "2026-11-28",
-   "risk_open": 40.02,
+   "risk_open": 30.82,
    "fees": 0.0,
    "half_done": false,
    "be_moved": false,
@@ -42,7 +42,7 @@
     "regime_ok": false,
     "notional": 8451.58
    },
-   "last": 3683.2,
+   "last": 3679.2,
    "margin": 422.6
   }
  ],
@@ -3948,10 +3948,10 @@
     "pivot_high": 10.72,
     "rvol": 0.58,
     "above_ma50_pct": 2.76,
-    "shares": 40,
-    "notional": 428.8,
-    "risk_dollars": 16.1,
-    "risk_pct_actual": 1.31,
+    "shares": 39,
+    "notional": 418.08,
+    "risk_dollars": 15.7,
+    "risk_pct_actual": 1.29,
     "stretch_target": 12.86,
     "score": 57,
     "news": [
@@ -4010,7 +4010,7 @@
     "shares": 47,
     "notional": 423.47,
     "risk_dollars": 24.13,
-    "risk_pct_actual": 1.96,
+    "risk_pct_actual": 1.98,
     "stretch_target": 10.81,
     "score": 50,
     "news": [
@@ -4054,24 +4054,24 @@
     "kind": "gold",
     "ticker": "XAUUSD",
     "side": "short",
-    "state": "WATCH_SELL",
-    "pattern": "המשך מגמה ↓",
-    "price": 3683.2,
-    "entry": 3683.2,
-    "stop": 3689.9,
-    "t1": 3673.19,
-    "t2": 3663.17,
+    "state": "SELL_NOW",
+    "pattern": "פולבק לגל ↓",
+    "price": 3679.2,
+    "entry": 3679.2,
+    "stop": 3685.6,
+    "t1": 3669.54,
+    "t2": 3659.87,
     "rr1": 1.5,
-    "atr": 4.45,
-    "rsi": 49.4,
-    "vwap": 3685.04,
+    "atr": 4.29,
+    "rsi": 43.0,
+    "vwap": 3684.94,
     "stop_pct": 0.18,
-    "ounces": 2.33,
-    "notional": 8581.86,
-    "margin": 429.09,
-    "risk_dollars": 15.61,
-    "shares": 2.33,
-    "score": 51,
+    "ounces": 2.32,
+    "notional": 8535.74,
+    "margin": 426.79,
+    "risk_dollars": 14.85,
+    "shares": 2.32,
+    "score": 62,
     "news": [],
     "regime_ok": false
    }
@@ -5448,7 +5448,7 @@
   ],
   [
    "2026-11-30",
-   1229.17
+   1219.97
   ]
  ],
  "cooldown": {},
@@ -5561,7 +5561,7 @@
    "name": "👹 בוס היום",
    "target": 98.33,
    "legend": 245.83,
-   "done": 0.0,
+   "done": -9.2,
    "base": 1229.17,
    "pct": 0,
    "pct_legend": 0,
@@ -5577,8 +5577,8 @@
   "weekly_stop_hit": false,
   "day_pnl": 0.0,
   "week_pnl": 0,
-  "daily_limit": -73.75,
-  "weekly_limit": -147.5
+  "daily_limit": -73.2,
+  "weekly_limit": -146.4
  },
  "log": [
   {
@@ -5924,13 +5924,19 @@
   "all": 221.67,
   "all_pct": 22.17
  },
- "rejected": [],
- "updated_utc": "2026-11-30T09:49:12.900405+00:00",
- "updated_israel": "2026-11-30 11:49",
+ "rejected": [
+  {
+   "ticker": "XAUUSD",
+   "kind": "gold",
+   "why": "already_open"
+  }
+ ],
+ "updated_utc": "2026-11-30T10:05:38.766263+00:00",
+ "updated_israel": "2026-11-30 12:05",
  "market": {
   "open": false,
-  "et": "04:49",
-  "il": "11:49"
+  "et": "05:05",
+  "il": "12:05"
  },
  "stats": {
   "trades": 134,
@@ -7057,10 +7063,10 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 718,
+   "bars": 722,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3683.2,
+   "last_price": 3679.2,
    "signals": 1,
    "today_trades": 0,
    "health": {
@@ -7082,11 +7088,11 @@
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
    "open": 1,
-   "heat": 40.02,
+   "heat": 30.82,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 0
+    "blocked": 1
    }
   },
   "news": {
@@ -7095,7 +7101,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 16,
    "covered": 2,
-   "updated": "2026-11-30 11:49"
+   "updated": "2026-11-30 12:05"
   }
  },
  "gold_today": {
@@ -7663,6 +7669,6 @@
     "about": "זהב"
    }
   ],
-  "updated": "2026-11-30 11:49"
+  "updated": "2026-11-30 12:05"
  }
 }
