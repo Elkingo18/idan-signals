@@ -2,13 +2,13 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 964.0746066654647,
-  "equity": 1229.42,
+  "cash": 535.4753566654647,
+  "equity": 1229.08,
   "realized_pnl": 249.25,
-  "open_pnl": -6.89,
+  "open_pnl": -7.23,
   "peak_equity": 1279.92,
   "max_dd_pct": -12.41,
-  "return_pct": 22.94,
+  "return_pct": 22.91,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -44,6 +44,38 @@
    },
    "last": 17.69,
    "margin": 0.0
+  },
+  {
+   "id": "XAUUSD-1796391694",
+   "kind": "gold",
+   "ticker": "XAUUSD",
+   "side": "long",
+   "sector": "other",
+   "qty": 2.3,
+   "qty_left": 2.3,
+   "entry": 3726.95,
+   "stop": 3712.2,
+   "orig_stop": 3712.2,
+   "t1": 3748.76,
+   "t2": 3770.71,
+   "opened": "2026-12-04T15:41:34.355069+02:00",
+   "opened_day": "2026-12-04",
+   "risk_open": 33.58,
+   "fees": 0.0,
+   "half_done": false,
+   "be_moved": false,
+   "score": 47,
+   "pattern": "חציית ממוצעים",
+   "snap": {
+    "rsi": 80.1,
+    "rvol": null,
+    "score": 47,
+    "stop_pct": 0.39,
+    "regime_ok": false,
+    "notional": 8571.64
+   },
+   "last": 3726.8,
+   "margin": 428.6
   }
  ],
  "closed": [
@@ -4254,7 +4286,33 @@
    }
   ],
   "day": [],
-  "gold": []
+  "gold": [
+   {
+    "kind": "gold",
+    "ticker": "XAUUSD",
+    "side": "long",
+    "state": "BUY_NOW",
+    "pattern": "חציית ממוצעים",
+    "price": 3726.8,
+    "entry": 3726.8,
+    "stop": 3712.2,
+    "t1": 3748.76,
+    "t2": 3770.71,
+    "rr1": 1.5,
+    "atr": 9.76,
+    "rsi": 80.1,
+    "vwap": 3672.25,
+    "stop_pct": 0.39,
+    "ounces": 2.3,
+    "notional": 8571.64,
+    "margin": 428.58,
+    "risk_dollars": 33.58,
+    "shares": 2.3,
+    "score": 47,
+    "news": [],
+    "regime_ok": false
+   }
+  ]
  },
  "calendar": {
   "2026-12-04": {
@@ -5669,7 +5727,7 @@
   ],
   [
    "2026-12-04",
-   1229.42
+   1229.08
   ]
  ],
  "cooldown": {},
@@ -5782,10 +5840,10 @@
    "name": "👹 בוס היום",
    "target": 95.01,
    "legend": 237.53,
-   "done": 41.75,
+   "done": 41.41,
    "base": 1187.67,
    "pct": 44,
-   "pct_legend": 18,
+   "pct_legend": 17,
    "beaten": false,
    "legendary": false
   },
@@ -5798,10 +5856,14 @@
   "weekly_stop_hit": false,
   "day_pnl": 48.51,
   "week_pnl": 27.58,
-  "daily_limit": -73.77,
-  "weekly_limit": -147.53
+  "daily_limit": -73.74,
+  "weekly_limit": -147.49
  },
  "log": [
+  {
+   "t": "2026-12-04 15:41",
+   "m": "OPEN GOLD XAUUSD x2.3 @ 3726.9500 stop 3712.2 T1 3748.76"
+  },
   {
    "t": "2026-12-04 08:58",
    "m": "EXIT XAUUSD x1.11 @ 3724.7300 (T2) P/L $+32.55 / +1.47R"
@@ -6117,10 +6179,6 @@
   {
    "t": "2026-10-20 02:04",
    "m": "EXIT SNAP x55 @ 6.2669 (time_stop) P/L $+0.86 / +0.03R"
-  },
-  {
-   "t": "2026-10-16 02:39",
-   "m": "EXIT XAUUSD x1.02 @ 4184.6000 (stop) P/L $+5.36 / +0.62R"
   }
  ],
  "month_open_equity": {
@@ -6146,12 +6204,12 @@
   "all_pct": 24.93
  },
  "rejected": [],
- "updated_utc": "2026-12-04T10:42:53.243140+00:00",
- "updated_israel": "2026-12-04 12:42",
+ "updated_utc": "2026-12-04T13:41:34.355069+00:00",
+ "updated_israel": "2026-12-04 15:41",
  "market": {
   "open": false,
-  "et": "05:42",
-  "il": "12:42"
+  "et": "08:41",
+  "il": "15:41"
  },
  "stats": {
   "trades": 137,
@@ -7278,12 +7336,12 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 1171,
+   "bars": 1207,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3667.5,
-   "signals": 0,
-   "today_trades": 1,
+   "last_price": 3726.8,
+   "signals": 1,
+   "today_trades": 2,
    "health": {
     "n": 20,
     "exp": 4.71,
@@ -7296,14 +7354,14 @@
     "trades": 2,
     "pnl": 48.51
    },
-   "open_now": 0
+   "open_now": 1
   },
   "guard": {
    "icon": "🛡️",
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
-   "open": 1,
-   "heat": 16.23,
+   "open": 2,
+   "heat": 49.81,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
@@ -7316,12 +7374,12 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 28,
    "covered": 5,
-   "updated": "2026-12-04 12:43"
+   "updated": "2026-12-04 15:41"
   }
  },
  "gold_today": {
   "date": "2026-12-04",
-  "count": 1
+  "count": 2
  },
  "health": {
   "swing": {
@@ -7922,14 +7980,25 @@
   },
   "market": [
    {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
+    "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
+    "dir": "neg",
     "tag": null,
     "sources": 1,
-    "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus",
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap",
-    "src": "Stocktwits",
-    "time": "2026-12-03 23:08",
+    "title": "Is The Stock Market Fall Over?",
+    "url": "https://www.trefis.com/stock/spy/articles/629553/is-the-stock-market-fall-over/2026-12-04",
+    "src": "Trefis",
+    "time": "2026-12-04 11:00",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "Buy Gold Now? What $1 Million In GLD Became",
+    "url": "https://www.trefis.com/stock/gld/articles/631283/buy-gold-now-what-1-million-in-gld-became/2026-12-04",
+    "src": "Trefis",
+    "time": "2026-12-04 11:04",
     "about": "שוק"
    },
    {
@@ -7955,25 +8024,14 @@
     "about": "שוק"
    },
    {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
-    "url": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/",
-    "src": "Motley Fool",
-    "time": "2026-12-03 22:23",
-    "about": "שוק"
-   },
-   {
     "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
     "dir": "pos",
     "tag": null,
     "sources": 1,
-    "title": "Vanguard's Growth ETF Charges a Fraction of Invesco QQQ's Fee. Here's the One I Think Is the Better 20-Year Holding.",
-    "url": "https://www.fool.com/investing/2026/12/03/vanguard-s-growth-etf-charges-a-fraction-of-invesco-qqq-s-fee-here-s-the-one-i-think-is-the-better-20-year-holding/",
-    "src": "Motley Fool",
-    "time": "2026-12-04 04:17",
+    "title": "Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100",
+    "url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-04 12:57",
     "about": "שוק"
    },
    {
@@ -7981,10 +8039,10 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "QQQ vs. SPMO: Two Different Ways to Bet Big on Tech Right Now",
-    "url": "https://www.fool.com/investing/2026/12/03/qqq-vs-spmo-two-different-ways-bet-big-on-tech-right-now/",
+    "title": "VOO vs. QQQ: Which ETF Is the Better Buy After the AI Selloff?",
+    "url": "https://www.fool.com/investing/2026/12/04/voo-vs-qqq-which-etf-is-the-better-buy-after-the-ai-selloff/",
     "src": "Motley Fool",
-    "time": "2026-12-03 19:51",
+    "time": "2026-12-04 11:35",
     "about": "שוק"
    },
    {
@@ -7992,24 +8050,24 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Exchange-Traded Funds, US Equities Mixed After Midday",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html",
-    "src": "MT Newswires",
-    "time": "2026-12-03 18:14",
+    "title": "QQQ's Quick Recoveries Hide One 16-Year Wait",
+    "url": "https://www.trefis.com/stock/qqq/articles/631284/qqq-s-quick-recoveries-hide-one-16-year-wait/2026-12-04",
+    "src": "Trefis",
+    "time": "2026-12-04 11:17",
     "about": "שוק"
    },
    {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Zimbabwe’s central bank tops five-tonne gold target as ZiG reserves near $2bn",
-    "url": "http://www.intellinews.com/zimbabwe-s-central-bank-tops-five-tonne-gold-target-as-zig-reserves-near-2bn-491079/",
-    "src": "IntelliNews",
-    "time": "2026-12-04 10:21",
-    "about": "זהב"
+    "title": "Nasdaq Futures Sink 2% Today After OpenAI Report. What It Costs a 66-Year-Old Retiree With $1 Million in QQQ, and Why All 20 of the Fund’s Best Days Since 2000 Came Withi",
+    "url": "https://247wallst.com/investing/2026/12/04/nasdaq-futures-sink-2-today-after-openai-report-what-it-costs-a-66-year-old-retiree-with-1-million-in-qqq-and-why-all-20-of-the-funds-best-days-since-2000-came-within-days-of-a-drop-like-this/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-04 11:07",
+    "about": "שוק"
    }
   ],
-  "updated": "2026-12-04 12:43"
+  "updated": "2026-12-04 15:41"
  }
 }
