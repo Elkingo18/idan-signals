@@ -3,12 +3,12 @@
  "wallet": {
   "start": 1000.0,
   "cash": 597.4575816654642,
-  "equity": 1316.0,
+  "equity": 1326.45,
   "realized_pnl": 345.29,
-  "open_pnl": -16.34,
+  "open_pnl": -5.89,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 31.6,
+  "return_pct": 32.65,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -60,7 +60,7 @@
    "t2": 3830.88,
    "opened": "2026-12-08T08:25:43.365258+02:00",
    "opened_day": "2026-12-08",
-   "risk_open": 11.42,
+   "risk_open": 21.87,
    "fees": 0.0,
    "half_done": false,
    "be_moved": false,
@@ -74,7 +74,7 @@
     "regime_ok": false,
     "notional": 9252.71
    },
-   "last": 3804.7,
+   "last": 3809.0,
    "margin": 462.65
   }
  ],
@@ -4186,7 +4186,7 @@
     "shares": 37,
     "notional": 458.06,
     "risk_dollars": 23.62,
-    "risk_pct_actual": 1.79,
+    "risk_pct_actual": 1.78,
     "stretch_target": 14.86,
     "score": 65,
     "news": [
@@ -4242,10 +4242,10 @@
     "pivot_high": 13.18,
     "rvol": 1.28,
     "above_ma50_pct": 9.42,
-    "shares": 34,
-    "notional": 448.12,
-    "risk_dollars": 21.57,
-    "risk_pct_actual": 1.64,
+    "shares": 35,
+    "notional": 461.3,
+    "risk_dollars": 22.2,
+    "risk_pct_actual": 1.67,
     "stretch_target": 15.82,
     "score": 58,
     "news": [
@@ -4301,10 +4301,10 @@
     "pivot_high": 10.49,
     "rvol": 0.7,
     "above_ma50_pct": 1.76,
-    "shares": 43,
-    "notional": 451.07,
-    "risk_dollars": 15.04,
-    "risk_pct_actual": 1.14,
+    "shares": 44,
+    "notional": 461.56,
+    "risk_dollars": 15.39,
+    "risk_pct_actual": 1.16,
     "stretch_target": 12.59,
     "score": 57,
     "news": [
@@ -4360,10 +4360,10 @@
     "pivot_high": 8.19,
     "rvol": 1.02,
     "above_ma50_pct": 10.72,
-    "shares": 39,
-    "notional": 319.41,
-    "risk_dollars": 25.67,
-    "risk_pct_actual": 1.95,
+    "shares": 40,
+    "notional": 327.6,
+    "risk_dollars": 26.32,
+    "risk_pct_actual": 1.98,
     "stretch_target": 9.83,
     "score": 52,
     "news": [
@@ -4402,7 +4402,33 @@
    }
   ],
   "day": [],
-  "gold": []
+  "gold": [
+   {
+    "kind": "gold",
+    "ticker": "XAUUSD",
+    "side": "long",
+    "state": "BUY_NOW",
+    "pattern": "פולבק לגל",
+    "price": 3809.0,
+    "entry": 3809.0,
+    "stop": 3803.4,
+    "t1": 3817.43,
+    "t2": 3825.85,
+    "rr1": 1.5,
+    "atr": 3.74,
+    "rsi": 54.7,
+    "vwap": 3805.78,
+    "stop_pct": 0.15,
+    "ounces": 2.43,
+    "notional": 9255.87,
+    "margin": 462.79,
+    "risk_dollars": 13.61,
+    "shares": 2.43,
+    "score": 56,
+    "news": [],
+    "regime_ok": false
+   }
+  ]
  },
  "calendar": {
   "2026-12-08": {
@@ -5868,7 +5894,7 @@
   ],
   [
    "2026-12-08",
-   1316.0
+   1326.45
   ]
  ],
  "cooldown": {},
@@ -5981,10 +6007,10 @@
    "name": "👹 בוס היום",
    "target": 105.89,
    "legend": 264.73,
-   "done": -7.66,
+   "done": 2.79,
    "base": 1323.66,
-   "pct": 0,
-   "pct_legend": 0,
+   "pct": 3,
+   "pct_legend": 1,
    "beaten": false,
    "legendary": false
   },
@@ -5997,8 +6023,8 @@
   "weekly_stop_hit": false,
   "day_pnl": 6.3,
   "week_pnl": 20.76,
-  "daily_limit": -78.96,
-  "weekly_limit": -157.92
+  "daily_limit": -79.59,
+  "weekly_limit": -159.17
  },
  "log": [
   {
@@ -6344,13 +6370,19 @@
   "all": 345.29,
   "all_pct": 34.53
  },
- "rejected": [],
- "updated_utc": "2026-12-08T11:50:30.847354+00:00",
- "updated_israel": "2026-12-08 13:50",
+ "rejected": [
+  {
+   "ticker": "XAUUSD",
+   "kind": "gold",
+   "why": "already_open"
+  }
+ ],
+ "updated_utc": "2026-12-08T11:59:30.266683+00:00",
+ "updated_israel": "2026-12-08 13:59",
  "market": {
   "open": false,
-  "et": "06:50",
-  "il": "13:50"
+  "et": "06:59",
+  "il": "13:59"
  },
  "stats": {
   "trades": 141,
@@ -7477,11 +7509,11 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 907,
+   "bars": 908,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3804.7,
-   "signals": 0,
+   "last_price": 3809.0,
+   "signals": 1,
    "today_trades": 1,
    "health": {
     "n": 20,
@@ -7502,11 +7534,11 @@
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
    "open": 2,
-   "heat": 25.85,
+   "heat": 36.3,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 0
+    "blocked": 1
    }
   },
   "news": {
@@ -7515,7 +7547,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 28,
    "covered": 5,
-   "updated": "2026-12-08 13:50"
+   "updated": "2026-12-08 13:59"
   }
  },
  "gold_today": {
@@ -8209,6 +8241,6 @@
     "about": "שוק"
    }
   ],
-  "updated": "2026-12-08 13:50"
+  "updated": "2026-12-08 13:59"
  }
 }
