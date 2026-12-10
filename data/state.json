@@ -3,12 +3,12 @@
  "wallet": {
   "start": 1000.0,
   "cash": 652.7666816654641,
-  "equity": 1283.62,
+  "equity": 1285.25,
   "realized_pnl": 325.85,
-  "open_pnl": -29.28,
+  "open_pnl": -27.65,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 28.36,
+  "return_pct": 28.53,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -60,7 +60,7 @@
    "t2": 3879.98,
    "opened": "2026-12-09T22:41:05.343592+02:00",
    "opened_day": "2026-12-09",
-   "risk_open": 22.24,
+   "risk_open": 23.87,
    "fees": 0.0,
    "half_done": false,
    "be_moved": false,
@@ -74,7 +74,7 @@
     "regime_ok": false,
     "notional": 7757.71
    },
-   "last": 3788.0,
+   "last": 3788.8,
    "margin": 387.9
   }
  ],
@@ -4215,7 +4215,7 @@
     "shares": 18,
     "notional": 331.38,
     "risk_dollars": 24.97,
-    "risk_pct_actual": 1.95,
+    "risk_pct_actual": 1.94,
     "stretch_target": 22.09,
     "score": 58,
     "news": [
@@ -4318,24 +4318,24 @@
     "kind": "gold",
     "ticker": "XAUUSD",
     "side": "short",
-    "state": "SELL_NOW",
-    "pattern": "פולבק לגל ↓",
-    "price": 3788.0,
-    "entry": 3788.0,
-    "stop": 3796.8,
-    "t1": 3774.84,
-    "t2": 3761.68,
+    "state": "WATCH_SELL",
+    "pattern": "המשך מגמה ↓",
+    "price": 3788.8,
+    "entry": 3788.8,
+    "stop": 3797.0,
+    "t1": 3776.51,
+    "t2": 3764.21,
     "rr1": 1.5,
-    "atr": 5.85,
-    "rsi": 43.1,
-    "vwap": 3797.62,
-    "stop_pct": 0.23,
+    "atr": 5.46,
+    "rsi": 44.1,
+    "vwap": 3797.02,
+    "stop_pct": 0.22,
     "ounces": 2.37,
-    "notional": 8977.56,
-    "margin": 448.88,
-    "risk_dollars": 20.86,
+    "notional": 8979.46,
+    "margin": 448.97,
+    "risk_dollars": 19.43,
     "shares": 2.37,
-    "score": 62,
+    "score": 57,
     "news": [],
     "regime_ok": false
    }
@@ -5813,7 +5813,7 @@
   ],
   [
    "2026-12-10",
-   1283.62
+   1285.25
   ]
  ],
  "cooldown": {},
@@ -5926,10 +5926,10 @@
    "name": "👹 בוס היום",
    "target": 102.69,
    "legend": 256.72,
-   "done": 0.0,
+   "done": 1.63,
    "base": 1283.62,
-   "pct": 0,
-   "pct_legend": 0,
+   "pct": 2,
+   "pct_legend": 1,
    "beaten": false,
    "legendary": false
   },
@@ -5942,8 +5942,8 @@
   "weekly_stop_hit": false,
   "day_pnl": 0.0,
   "week_pnl": 1.32,
-  "daily_limit": -77.02,
-  "weekly_limit": -154.03
+  "daily_limit": -77.11,
+  "weekly_limit": -154.23
  },
  "log": [
   {
@@ -6289,19 +6289,13 @@
   "all": 325.85,
   "all_pct": 32.59
  },
- "rejected": [
-  {
-   "ticker": "XAUUSD",
-   "kind": "gold",
-   "why": "already_open"
-  }
- ],
- "updated_utc": "2026-12-10T09:00:40.253603+00:00",
- "updated_israel": "2026-12-10 11:00",
+ "rejected": [],
+ "updated_utc": "2026-12-10T09:24:41.410680+00:00",
+ "updated_israel": "2026-12-10 11:24",
  "market": {
   "open": false,
-  "et": "04:00",
-  "il": "11:00"
+  "et": "04:24",
+  "il": "11:24"
  },
  "stats": {
   "trades": 142,
@@ -7428,10 +7422,10 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 945,
+   "bars": 949,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3788.0,
+   "last_price": 3788.8,
    "signals": 1,
    "today_trades": 0,
    "health": {
@@ -7453,11 +7447,11 @@
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
    "open": 2,
-   "heat": 46.57,
+   "heat": 48.2,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 1
+    "blocked": 0
    }
   },
   "news": {
@@ -7466,7 +7460,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 16,
    "covered": 2,
-   "updated": "2026-12-10 11:00"
+   "updated": "2026-12-10 11:24"
   }
  },
  "gold_today": {
@@ -7990,17 +7984,6 @@
     "about": "שוק"
    },
    {
-    "summary": "דיווח חיובי · הוצלב ב-2 מקורות שונים",
-    "dir": "pos",
-    "tag": null,
-    "sources": 2,
-    "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
-    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/?src=A00220&yptr=yahoo",
-    "src": "Investor's Business Daily",
-    "time": "2026-12-09 21:40",
-    "about": "שוק"
-   },
-   {
     "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
     "dir": "neg",
     "tag": null,
@@ -8023,6 +8006,17 @@
     "about": "שוק"
    },
    {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "Fed Expected to Hike Rates +25bps Today",
+    "url": "https://finance.yahoo.com/economy/policy/articles/fed-expected-hike-rates-25bps-142200963.html",
+    "src": "Zacks",
+    "time": "2026-12-09 14:22",
+    "about": "שוק"
+   },
+   {
     "summary": "דיווח חיובי · פורסמו דוחות או צפי — צפויה תנודתיות סביב המניה · מקור יחיד — לקחת בזהירות",
     "dir": "pos",
     "tag": "דוחות",
@@ -8034,6 +8028,6 @@
     "about": "זהב"
    }
   ],
-  "updated": "2026-12-10 11:00"
+  "updated": "2026-12-10 11:24"
  }
 }
