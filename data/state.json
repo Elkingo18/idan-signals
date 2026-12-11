@@ -3,12 +3,12 @@
  "wallet": {
   "start": 1000.0,
   "cash": 550.6410066654639,
-  "equity": 1249.93,
+  "equity": 1254.13,
   "realized_pnl": 272.81,
-  "open_pnl": -9.94,
+  "open_pnl": -5.74,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 24.99,
+  "return_pct": 25.41,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -60,7 +60,7 @@
    "t2": 3774.14,
    "opened": "2026-12-11T12:51:31.156305+02:00",
    "opened_day": "2026-12-11",
-   "risk_open": 18.17,
+   "risk_open": 22.37,
    "fees": 0.0,
    "half_done": false,
    "be_moved": false,
@@ -74,7 +74,7 @@
     "regime_ok": false,
     "notional": 8739.36
    },
-   "last": 3750.8,
+   "last": 3752.6001,
    "margin": 436.99
   }
  ],
@@ -4244,7 +4244,7 @@
     "shares": 44,
     "notional": 435.16,
     "risk_dollars": 24.36,
-    "risk_pct_actual": 1.95,
+    "risk_pct_actual": 1.94,
     "stretch_target": 11.87,
     "score": 44,
     "news": [
@@ -4288,24 +4288,24 @@
     "kind": "gold",
     "ticker": "XAUUSD",
     "side": "long",
-    "state": "BUY_NOW",
-    "pattern": "פולבק לגל",
-    "price": 3750.8,
-    "entry": 3750.8,
-    "stop": 3743.0,
-    "t1": 3762.47,
-    "t2": 3774.14,
+    "state": "WATCH_BUY",
+    "pattern": "המשך מגמה",
+    "price": 3752.6,
+    "entry": 3752.6,
+    "stop": 3744.7,
+    "t1": 3764.41,
+    "t2": 3776.23,
     "rr1": 1.5,
-    "atr": 5.19,
-    "rsi": 62.2,
-    "vwap": 3722.24,
+    "atr": 5.25,
+    "rsi": 63.9,
+    "vwap": 3722.6,
     "stop_pct": 0.21,
     "ounces": 2.33,
-    "notional": 8739.36,
-    "margin": 436.97,
-    "risk_dollars": 18.17,
+    "notional": 8743.56,
+    "margin": 437.18,
+    "risk_dollars": 18.41,
     "shares": 2.33,
-    "score": 62,
+    "score": 57,
     "news": [],
     "regime_ok": false
    }
@@ -5800,7 +5800,7 @@
   ],
   [
    "2026-12-11",
-   1249.93
+   1254.13
   ]
  ],
  "cooldown": {},
@@ -5913,7 +5913,7 @@
    "name": "👹 בוס היום",
    "target": 100.89,
    "legend": 252.22,
-   "done": -11.15,
+   "done": -6.95,
    "base": 1261.08,
    "pct": 0,
    "pct_legend": 0,
@@ -5929,8 +5929,8 @@
   "weekly_stop_hit": false,
   "day_pnl": 0.0,
   "week_pnl": -51.72,
-  "daily_limit": -75.0,
-  "weekly_limit": -149.99
+  "daily_limit": -75.25,
+  "weekly_limit": -150.5
  },
  "log": [
   {
@@ -6277,12 +6277,12 @@
   "all_pct": 27.28
  },
  "rejected": [],
- "updated_utc": "2026-12-11T10:51:31.156305+00:00",
- "updated_israel": "2026-12-11 12:51",
+ "updated_utc": "2026-12-11T10:57:45.773126+00:00",
+ "updated_israel": "2026-12-11 12:57",
  "market": {
   "open": false,
-  "et": "05:51",
-  "il": "12:51"
+  "et": "05:57",
+  "il": "12:57"
  },
  "stats": {
   "trades": 143,
@@ -6505,8 +6505,12 @@
   {
    "t": "SAN",
    "sec": "fintech",
-   "state": "no_data",
-   "df": 0
+   "px": 11.17,
+   "trend": -9.4,
+   "rsi": 38,
+   "rvol": 1.0,
+   "df": 0,
+   "state": "none"
   },
   {
    "t": "ITUB",
@@ -7371,7 +7375,7 @@
    "icon": "📈",
    "name": "סוכן הסווינג",
    "domain": "70 מניות ≤$20 · גרף יומי",
-   "with_data": 68,
+   "with_data": 69,
    "signals": 1,
    "health": {
     "n": 12,
@@ -7405,10 +7409,10 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 1173,
+   "bars": 1174,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3750.8,
+   "last_price": 3752.6,
    "signals": 1,
    "today_trades": 1,
    "health": {
@@ -7430,7 +7434,7 @@
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
    "open": 2,
-   "heat": 31.7,
+   "heat": 35.9,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
@@ -7443,7 +7447,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 16,
    "covered": 2,
-   "updated": "2026-12-11 12:51"
+   "updated": "2026-12-11 12:57"
   }
  },
  "gold_today": {
@@ -7667,11 +7671,7 @@
    "t": "NB",
    "list": "לפני פריצה",
    "grp": "06/26",
-   "px": 2.31,
-   "trend": -20.7,
-   "rsi": 40,
-   "rvol": 0.8,
-   "near": false
+   "px": null
   },
   {
    "t": "HIMS",
@@ -8011,6 +8011,6 @@
     "about": "שוק"
    }
   ],
-  "updated": "2026-12-11 12:51"
+  "updated": "2026-12-11 12:57"
  }
 }
