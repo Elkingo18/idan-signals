@@ -2,17 +2,50 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 1261.671468021627,
-  "equity": 1261.67,
+  "cash": 821.4454680216272,
+  "equity": 1261.32,
   "realized_pnl": 274.62,
-  "open_pnl": 0.0,
+  "open_pnl": -0.36,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 26.17,
+  "return_pct": 26.13,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
- "positions": [],
+ "positions": [
+  {
+   "id": "XAUUSD-1797413529",
+   "kind": "gold",
+   "ticker": "XAUUSD",
+   "side": "short",
+   "sector": "other",
+   "qty": 2.4,
+   "qty_left": 2.4,
+   "entry": 3668.55,
+   "stop": 3676.0,
+   "orig_stop": 3676.0,
+   "t1": 3657.76,
+   "t2": 3646.82,
+   "opened": "2026-12-16T11:32:09.494286+02:00",
+   "opened_day": "2026-12-16",
+   "risk_open": 17.52,
+   "fees": 0.0,
+   "half_done": false,
+   "be_moved": false,
+   "score": 46,
+   "pattern": "שבירת טווח",
+   "snap": {
+    "rsi": 20.6,
+    "rvol": null,
+    "score": 46,
+    "stop_pct": 0.2,
+    "regime_ok": false,
+    "notional": 8804.88
+   },
+   "last": 3668.7,
+   "margin": 440.23
+  }
+ ],
  "closed": [
   {
    "ticker": "XAUUSD",
@@ -4339,24 +4372,24 @@
     "kind": "gold",
     "ticker": "XAUUSD",
     "side": "short",
-    "state": "WATCH_SELL",
-    "pattern": "המשך מגמה ↓",
-    "price": 3680.7,
-    "entry": 3680.7,
-    "stop": 3687.0,
-    "t1": 3671.2,
-    "t2": 3661.71,
+    "state": "SELL_NOW",
+    "pattern": "שבירת טווח",
+    "price": 3668.7,
+    "entry": 3668.7,
+    "stop": 3676.0,
+    "t1": 3657.76,
+    "t2": 3646.82,
     "rr1": 1.5,
-    "atr": 4.22,
-    "rsi": 30.3,
-    "vwap": 3695.16,
-    "stop_pct": 0.17,
-    "ounces": 2.39,
-    "notional": 8796.87,
-    "margin": 439.84,
-    "risk_dollars": 15.06,
-    "shares": 2.39,
-    "score": 51,
+    "atr": 4.86,
+    "rsi": 20.6,
+    "vwap": 3691.71,
+    "stop_pct": 0.2,
+    "ounces": 2.4,
+    "notional": 8804.88,
+    "margin": 440.24,
+    "risk_dollars": 17.52,
+    "shares": 2.4,
+    "score": 46,
     "news": [],
     "regime_ok": false
    }
@@ -5919,7 +5952,7 @@
   ],
   [
    "2026-12-16",
-   1261.67
+   1261.32
   ]
  ],
  "cooldown": {},
@@ -6032,7 +6065,7 @@
    "name": "👹 בוס היום",
    "target": 100.93,
    "legend": 252.33,
-   "done": 0.0,
+   "done": -0.35,
    "base": 1261.67,
    "pct": 0,
    "pct_legend": 0,
@@ -6048,10 +6081,14 @@
   "weekly_stop_hit": false,
   "day_pnl": 13.75,
   "week_pnl": 20.68,
-  "daily_limit": -75.7,
-  "weekly_limit": -151.4
+  "daily_limit": -75.68,
+  "weekly_limit": -151.36
  },
  "log": [
+  {
+   "t": "2026-12-16 11:32",
+   "m": "OPEN GOLD SHORT XAUUSD x2.4 @ 3668.5500 stop 3676.0 T1 3657.76"
+  },
   {
    "t": "2026-12-16 04:12",
    "m": "EXIT XAUUSD x1.16 @ 3730.6000 (stop) P/L $+13.75 / +0.54R"
@@ -6367,10 +6404,6 @@
   {
    "t": "2026-10-28 20:48",
    "m": "OPEN GOLD XAUUSD x2.03 @ 4074.3500 stop 4063.2 T1 4090.67"
-  },
-  {
-   "t": "2026-10-27 14:02",
-   "m": "EXIT XAUUSD x2.06 @ 4022.0500 (stop) P/L $-12.57 / -1.03R"
   }
  ],
  "month_open_equity": {
@@ -6396,12 +6429,12 @@
   "all_pct": 27.46
  },
  "rejected": [],
- "updated_utc": "2026-12-16T09:28:48.778957+00:00",
- "updated_israel": "2026-12-16 11:28",
+ "updated_utc": "2026-12-16T09:32:09.494286+00:00",
+ "updated_israel": "2026-12-16 11:32",
  "market": {
   "open": false,
-  "et": "04:28",
-  "il": "11:28"
+  "et": "04:32",
+  "il": "11:32"
  },
  "stats": {
   "trades": 147,
@@ -6986,8 +7019,12 @@
   {
    "t": "AI",
    "sec": "ai",
-   "state": "no_data",
-   "df": 0
+   "px": 4.58,
+   "trend": -56.2,
+   "rsi": 19,
+   "rvol": 1.4,
+   "df": 0,
+   "state": "none"
   },
   {
    "t": "PONY",
@@ -7486,7 +7523,7 @@
    "icon": "📈",
    "name": "סוכן הסווינג",
    "domain": "70 מניות ≤$20 · גרף יומי",
-   "with_data": 67,
+   "with_data": 68,
    "signals": 1,
    "health": {
     "n": 13,
@@ -7520,12 +7557,12 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 878,
+   "bars": 879,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3680.7,
+   "last_price": 3668.7,
    "signals": 1,
-   "today_trades": 0,
+   "today_trades": 1,
    "health": {
     "n": 20,
     "exp": 4.21,
@@ -7538,14 +7575,14 @@
     "trades": 1,
     "pnl": 13.75
    },
-   "open_now": 0
+   "open_now": 1
   },
   "guard": {
    "icon": "🛡️",
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
-   "open": 0,
-   "heat": 0,
+   "open": 1,
+   "heat": 17.52,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
@@ -7558,11 +7595,11 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 12,
    "covered": 1,
-   "updated": "2026-12-16 11:28"
+   "updated": "2026-12-16 11:32"
   }
  },
  "gold_today": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "count": 1
  },
  "health": {
@@ -8084,6 +8121,6 @@
     "about": "זהב"
    }
   ],
-  "updated": "2026-12-16 11:28"
+  "updated": "2026-12-16 11:32"
  }
 }
