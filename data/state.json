@@ -2,37 +2,22 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 821.4454680216272,
-  "equity": 1261.32,
-  "realized_pnl": 274.62,
-  "open_pnl": -0.36,
+  "cash": 1243.4354680216275,
+  "equity": 1243.44,
+  "realized_pnl": 256.38,
+  "open_pnl": 0.0,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 26.13,
+  "return_pct": 24.34,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
- "positions": [
+ "positions": [],
+ "closed": [
   {
-   "id": "XAUUSD-1797413529",
-   "kind": "gold",
    "ticker": "XAUUSD",
+   "kind": "gold",
    "side": "short",
-   "sector": "other",
-   "qty": 2.4,
-   "qty_left": 2.4,
-   "entry": 3668.55,
-   "stop": 3676.0,
-   "orig_stop": 3676.0,
-   "t1": 3657.76,
-   "t2": 3646.82,
-   "opened": "2026-12-16T11:32:09.494286+02:00",
-   "opened_day": "2026-12-16",
-   "risk_open": 17.52,
-   "fees": 0.0,
-   "half_done": false,
-   "be_moved": false,
-   "score": 46,
    "pattern": "שבירת טווח",
    "snap": {
     "rsi": 20.6,
@@ -42,11 +27,22 @@
     "regime_ok": false,
     "notional": 8804.88
    },
-   "last": 3668.7,
-   "margin": 440.23
-  }
- ],
- "closed": [
+   "stop": 3676.0,
+   "t1": 3657.76,
+   "t2": 3646.82,
+   "fees": 0.0,
+   "qty": 2.4,
+   "entry": 3668.55,
+   "exit": 3676.15,
+   "pnl": -18.24,
+   "r": -1.02,
+   "reason": "stop",
+   "opened": "2026-12-16T11:32:09.494286+02:00",
+   "closed": "2026-12-16T14:20:08.981231+02:00",
+   "day": "2026-12-16",
+   "held_days": 0,
+   "followed_rules": true
+  },
   {
    "ticker": "XAUUSD",
    "kind": "gold",
@@ -4325,13 +4321,23 @@
     "pivot_high": 12.93,
     "rvol": 0.88,
     "above_ma50_pct": 0.42,
-    "shares": 27,
-    "notional": 349.11,
-    "risk_dollars": 25.21,
-    "risk_pct_actual": 2.0,
+    "shares": 26,
+    "notional": 336.18,
+    "risk_dollars": 24.27,
+    "risk_pct_actual": 1.95,
     "stretch_target": 15.52,
     "score": 57,
     "news": [
+     {
+      "summary": "דיווח חיובי · שיתוף פעולה חדש · מקור יחיד — לקחת בזהירות",
+      "dir": "pos",
+      "tag": "שיתוף פעולה",
+      "sources": 1,
+      "title": "How Investors Are Reacting To American Airlines Stock DoorDash Miles Partnership",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-american-airlines-stock-100734605.html",
+      "src": "Simply Wall St.",
+      "time": "2026-12-16 10:07"
+     },
      {
       "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
       "dir": "neg",
@@ -4343,71 +4349,35 @@
       "time": "2026-12-14 17:53"
      },
      {
-      "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
-      "dir": "neg",
-      "tag": null,
-      "sources": 1,
-      "title": "2 Airline Stocks Are Taking Off As Oil Keeps Falling",
-      "url": "https://247wallst.com/investing/2026/12/12/2-airline-stocks-are-taking-off-as-oil-keeps-falling/",
-      "src": "24/7 Wall St.",
-      "time": "2026-12-12 15:12"
-     },
-     {
-      "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+      "summary": "דיווח ניטרלי · הוצלב ב-2 מקורות שונים",
       "dir": "neu",
       "tag": null,
-      "sources": 1,
-      "title": "American Airlines (AAL) Declines More Than Market: Some Information for Investors",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-declines-more-221502356.html",
-      "src": "Zacks",
-      "time": "2026-12-15 22:15"
+      "sources": 2,
+      "title": "American Airlines (AAL) Stock May Be A Bargain On New Safety Rules",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-stock-may-110941974.html",
+      "src": "Simply Wall St.",
+      "time": "2026-12-16 11:09"
      }
     ],
     "regime_ok": false
    }
   ],
   "day": [],
-  "gold": [
-   {
-    "kind": "gold",
-    "ticker": "XAUUSD",
-    "side": "short",
-    "state": "SELL_NOW",
-    "pattern": "שבירת טווח",
-    "price": 3668.7,
-    "entry": 3668.7,
-    "stop": 3676.0,
-    "t1": 3657.76,
-    "t2": 3646.82,
-    "rr1": 1.5,
-    "atr": 4.86,
-    "rsi": 20.6,
-    "vwap": 3691.71,
-    "stop_pct": 0.2,
-    "ounces": 2.4,
-    "notional": 8804.88,
-    "margin": 440.24,
-    "risk_dollars": 17.52,
-    "shares": 2.4,
-    "score": 46,
-    "news": [],
-    "regime_ok": false
-   }
-  ]
+  "gold": []
  },
  "calendar": {
   "2026-12-16": {
-   "pnl": 13.75,
-   "trades": 1,
+   "pnl": -4.49,
+   "trades": 2,
    "wins": 1,
-   "losses": 0,
-   "r": 0.54,
+   "losses": 1,
+   "r": -0.48,
    "tickers": [
     "XAUUSD"
    ],
    "breaks": 0,
    "discipline": 100,
-   "status": "green"
+   "status": "red"
   },
   "2026-12-15": {
    "pnl": 18.47,
@@ -5952,14 +5922,16 @@
   ],
   [
    "2026-12-16",
-   1261.32
+   1243.44
   ]
  ],
- "cooldown": {},
+ "cooldown": {
+  "XAUUSD": 3
+ },
  "game": {
-  "xp": 6515,
+  "xp": 6510,
   "level": 10,
-  "streak": 2,
+  "streak": 0,
   "best_streak": 8,
   "badges": [
    {
@@ -6046,7 +6018,7 @@
    },
    {
     "t": "לסיים את היום ירוק",
-    "done": true,
+    "done": false,
     "xp": 20
    },
    {
@@ -6065,7 +6037,7 @@
    "name": "👹 בוס היום",
    "target": 100.93,
    "legend": 252.33,
-   "done": -0.35,
+   "done": -18.23,
    "base": 1261.67,
    "pct": 0,
    "pct_legend": 0,
@@ -6073,18 +6045,22 @@
    "legendary": false
   },
   "level_name": "🌌 מיתולוגי",
-  "xp_this_level": 1738,
+  "xp_this_level": 1733,
   "xp_next_level": 0
  },
  "halts": {
   "daily_stop_hit": false,
   "weekly_stop_hit": false,
-  "day_pnl": 13.75,
-  "week_pnl": 20.68,
-  "daily_limit": -75.68,
-  "weekly_limit": -151.36
+  "day_pnl": -4.49,
+  "week_pnl": 2.44,
+  "daily_limit": -74.61,
+  "weekly_limit": -149.21
  },
  "log": [
+  {
+   "t": "2026-12-16 14:20",
+   "m": "EXIT XAUUSD x2.4 @ 3676.1500 (stop) P/L $-18.24 / -1.02R"
+  },
   {
    "t": "2026-12-16 11:32",
    "m": "OPEN GOLD SHORT XAUUSD x2.4 @ 3668.5500 stop 3676.0 T1 3657.76"
@@ -6400,10 +6376,6 @@
   {
    "t": "2026-10-29 02:48",
    "m": "EXIT XAUUSD x2.03 @ 4063.0500 (stop) P/L $-22.94 / -1.01R"
-  },
-  {
-   "t": "2026-10-28 20:48",
-   "m": "OPEN GOLD XAUUSD x2.03 @ 4074.3500 stop 4063.2 T1 4090.67"
   }
  ],
  "month_open_equity": {
@@ -6418,30 +6390,30 @@
   "spy": 697.43
  },
  "periods": {
-  "day": 13.75,
-  "week": -51.23,
-  "month": 48.62,
-  "quarter": 26.73,
-  "half": 274.62,
-  "year": 274.62,
-  "two_year": 274.62,
-  "all": 274.62,
-  "all_pct": 27.46
+  "day": -4.49,
+  "week": -69.47,
+  "month": 30.38,
+  "quarter": 8.49,
+  "half": 256.38,
+  "year": 256.38,
+  "two_year": 256.38,
+  "all": 256.38,
+  "all_pct": 25.64
  },
  "rejected": [],
- "updated_utc": "2026-12-16T09:32:09.494286+00:00",
- "updated_israel": "2026-12-16 11:32",
+ "updated_utc": "2026-12-16T12:20:08.981231+00:00",
+ "updated_israel": "2026-12-16 14:20",
  "market": {
   "open": false,
-  "et": "04:32",
-  "il": "11:32"
+  "et": "07:20",
+  "il": "14:20"
  },
  "stats": {
-  "trades": 147,
-  "win_rate": 60.5,
-  "pf": 1.32,
-  "avg_r": 0.15,
-  "expectancy": 1.87,
+  "trades": 148,
+  "win_rate": 60.1,
+  "pf": 1.29,
+  "avg_r": 0.14,
+  "expectancy": 1.73,
   "best": 50.59,
   "worst": -53.04
  },
@@ -7557,11 +7529,11 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 879,
+   "bars": 913,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3668.7,
-   "signals": 1,
+   "last_price": 3677.6,
+   "signals": 0,
    "today_trades": 1,
    "health": {
     "n": 20,
@@ -7572,17 +7544,17 @@
    },
    "desc": "4 תבניות: חציית ממוצעים / פולבק לגל / החזרת VWAP / פריצת טווח — לשני הכיוונים. סטופ 1.5×ATR, יעדים 1.5R/3R.",
    "today": {
-    "trades": 1,
-    "pnl": 13.75
+    "trades": 2,
+    "pnl": -4.49
    },
-   "open_now": 1
+   "open_now": 0
   },
   "guard": {
    "icon": "🛡️",
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
-   "open": 1,
-   "heat": 17.52,
+   "open": 0,
+   "heat": 0,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
@@ -7595,7 +7567,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 12,
    "covered": 1,
-   "updated": "2026-12-16 11:32"
+   "updated": "2026-12-16 14:20"
   }
  },
  "gold_today": {
@@ -7612,8 +7584,8 @@
   },
   "gold": {
    "n": 20,
-   "exp": 4.21,
-   "pf": 1.5,
+   "exp": 3.79,
+   "pf": 1.43,
    "avg_r": 0.1,
    "status": "ok"
   },
@@ -7990,6 +7962,16 @@
   "tickers": {
    "AAL": [
     {
+     "summary": "דיווח חיובי · שיתוף פעולה חדש · מקור יחיד — לקחת בזהירות",
+     "dir": "pos",
+     "tag": "שיתוף פעולה",
+     "sources": 1,
+     "title": "How Investors Are Reacting To American Airlines Stock DoorDash Miles Partnership",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-american-airlines-stock-100734605.html",
+     "src": "Simply Wall St.",
+     "time": "2026-12-16 10:07"
+    },
+    {
      "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
      "dir": "neg",
      "tag": null,
@@ -8000,24 +7982,14 @@
      "time": "2026-12-14 17:53"
     },
     {
-     "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
-     "dir": "neg",
-     "tag": null,
-     "sources": 1,
-     "title": "2 Airline Stocks Are Taking Off As Oil Keeps Falling",
-     "url": "https://247wallst.com/investing/2026/12/12/2-airline-stocks-are-taking-off-as-oil-keeps-falling/",
-     "src": "24/7 Wall St.",
-     "time": "2026-12-12 15:12"
-    },
-    {
-     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+     "summary": "דיווח ניטרלי · הוצלב ב-2 מקורות שונים",
      "dir": "neu",
      "tag": null,
-     "sources": 1,
-     "title": "American Airlines (AAL) Declines More Than Market: Some Information for Investors",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-declines-more-221502356.html",
-     "src": "Zacks",
-     "time": "2026-12-15 22:15"
+     "sources": 2,
+     "title": "American Airlines (AAL) Stock May Be A Bargain On New Safety Rules",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-stock-may-110941974.html",
+     "src": "Simply Wall St.",
+     "time": "2026-12-16 11:09"
     },
     {
      "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
@@ -8033,6 +8005,39 @@
   },
   "market": [
    {
+    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
+    "dir": "pos",
+    "tag": null,
+    "sources": 1,
+    "title": "Natural Gas Jumped 8x In 16 Days In 2021. What If A Cyberattack Took Down Power, Water And Banks At Once?",
+    "url": "https://www.trefis.com/stock/spy/articles/631254/natural-gas-jumped-8x-in-16-days-in-2021-what-if-a-cyberattack-took-down-power-water-and-b/2026-12-16",
+    "src": "Trefis",
+    "time": "2026-12-16 11:04",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027",
+    "url": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-16 12:07",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",
+    "url": "https://unchainedcrypto.com/us-traders-can-now-bet-on-apple-nvidia-and-55-more-stocks-and-etfs-through-coinbase-perps/",
+    "src": "Unchained",
+    "time": "2026-12-16 11:45",
+    "about": "שוק"
+   },
+   {
     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
     "dir": "neu",
     "tag": null,
@@ -8041,39 +8046,6 @@
     "url": "https://www.fool.com/investing/2026/12/16/this-sp-500-etf-has-underrated-buy-the-dip-strategy-most-investors-dont-know-exists/",
     "src": "Motley Fool",
     "time": "2026-12-16 06:50",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tom-sosnoff-says-20-years-023004731.html",
-    "src": "Benzinga",
-    "time": "2026-12-16 02:30",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two “Times You Wanted To Be Buying The Market Hand Over Fist.”",
-    "url": "https://247wallst.com/investing/2026/12/15/an-unusual-market-signal-recently-flashed-for-just-the-3rd-time-since-2020-per-tom-lee-the-last-two-times-you-wanted-to-be-buying-the-market-hand-over-fist/",
-    "src": "24/7 Wall St.",
-    "time": "2026-12-16 00:37",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can’t",
-    "url": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/",
-    "src": "24/7 Wall St.",
-    "time": "2026-12-15 21:19",
     "about": "שוק"
    },
    {
@@ -8092,10 +8064,10 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Nasdaq-100 Flashes 'Death Cross' Signal. Is It Time To Flee The Stock Market?",
-    "url": "https://www.investors.com/news/nasdaq-100-death-cross/?src=A00220&yptr=yahoo",
-    "src": "Investor's Business Daily",
-    "time": "2026-12-15 18:35",
+    "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can’t",
+    "url": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-15 21:19",
     "about": "שוק"
    },
    {
@@ -8103,10 +8075,10 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "The S&P 500 Fell 1.1% Monday. Here’s What That Cost a Retiree With $500,000 in an Index Fund",
-    "url": "https://247wallst.com/investing/etf/2026/12/15/the-sp-500-fell-1-1-monday-heres-what-that-cost-a-retiree-with-500000-in-an-index-fund/",
-    "src": "24/7 Wall St.",
-    "time": "2026-12-15 16:43",
+    "title": "Nasdaq-100 Flashes 'Death Cross' Signal. Is It Time To Flee The Stock Market?",
+    "url": "https://www.investors.com/news/nasdaq-100-death-cross/?src=A00220&yptr=yahoo",
+    "src": "Investor's Business Daily",
+    "time": "2026-12-15 18:35",
     "about": "שוק"
    },
    {
@@ -8114,13 +8086,13 @@
     "dir": "pos",
     "tag": null,
     "sources": 1,
-    "title": "Are precious metals poised for another rally? BTIG points to two key signals",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/precious-metals-poised-another-rally-082948388.html",
-    "src": "Investing.com",
-    "time": "2026-12-16 08:29",
+    "title": "Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-50-rout-2026-deals-062051502.html",
+    "src": "Bloomberg",
+    "time": "2026-12-16 06:20",
     "about": "זהב"
    }
   ],
-  "updated": "2026-12-16 11:32"
+  "updated": "2026-12-16 14:20"
  }
 }
