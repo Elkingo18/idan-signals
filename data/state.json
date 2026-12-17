@@ -3,12 +3,12 @@
  "wallet": {
   "start": 1000.0,
   "cash": 1039.0072557875847,
-  "equity": 1270.53,
+  "equity": 1270.3,
   "realized_pnl": 269.73,
-  "open_pnl": 13.75,
+  "open_pnl": 13.51,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 27.05,
+  "return_pct": 27.03,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -28,7 +28,7 @@
    "t2": 3714.42,
    "opened": "2026-12-17T03:45:23.324746+02:00",
    "opened_day": "2026-12-17",
-   "risk_open": 9.38,
+   "risk_open": 9.15,
    "fees": 0.0,
    "half_done": true,
    "be_moved": true,
@@ -42,7 +42,7 @@
     "regime_ok": false,
     "notional": 8673.85
    },
-   "last": 3702.8,
+   "last": 3702.6001,
    "margin": 433.71
   }
  ],
@@ -4370,24 +4370,24 @@
     "kind": "gold",
     "ticker": "XAUUSD",
     "side": "long",
-    "state": "BUY_NOW",
-    "pattern": "פולבק לגל",
-    "price": 3702.8,
-    "entry": 3702.8,
-    "stop": 3697.0,
-    "t1": 3711.52,
-    "t2": 3720.23,
+    "state": "WATCH_BUY",
+    "pattern": "המשך מגמה",
+    "price": 3702.6,
+    "entry": 3702.6,
+    "stop": 3696.4,
+    "t1": 3711.83,
+    "t2": 3721.05,
     "rr1": 1.5,
-    "atr": 3.87,
-    "rsi": 56.1,
-    "vwap": 3699.52,
-    "stop_pct": 0.16,
+    "atr": 4.1,
+    "rsi": 55.9,
+    "vwap": 3698.54,
+    "stop_pct": 0.17,
     "ounces": 2.4,
-    "notional": 8886.72,
-    "margin": 444.34,
-    "risk_dollars": 13.92,
+    "notional": 8886.24,
+    "margin": 444.31,
+    "risk_dollars": 14.88,
     "shares": 2.4,
-    "score": 62,
+    "score": 57,
     "news": [],
     "regime_ok": false
    }
@@ -5967,12 +5967,10 @@
   ],
   [
    "2026-12-17",
-   1270.53
+   1270.3
   ]
  ],
- "cooldown": {
-  "XAUUSD": 1
- },
+ "cooldown": {},
  "game": {
   "xp": 6585,
   "level": 10,
@@ -6082,7 +6080,7 @@
    "name": "👹 בוס היום",
    "target": 99.48,
    "legend": 248.69,
-   "done": 27.09,
+   "done": 26.86,
    "base": 1243.44,
    "pct": 27,
    "pct_legend": 11,
@@ -6098,8 +6096,8 @@
   "weekly_stop_hit": false,
   "day_pnl": 13.35,
   "week_pnl": 15.79,
-  "daily_limit": -76.23,
-  "weekly_limit": -152.46
+  "daily_limit": -76.22,
+  "weekly_limit": -152.44
  },
  "log": [
   {
@@ -6445,19 +6443,13 @@
   "all": 269.73,
   "all_pct": 26.97
  },
- "rejected": [
-  {
-   "ticker": "XAUUSD",
-   "kind": "gold",
-   "why": "already_open"
-  }
- ],
- "updated_utc": "2026-12-17T07:29:11.642295+00:00",
- "updated_israel": "2026-12-17 09:29",
+ "rejected": [],
+ "updated_utc": "2026-12-17T12:52:05.081258+00:00",
+ "updated_israel": "2026-12-17 14:52",
  "market": {
   "open": false,
-  "et": "02:29",
-  "il": "09:29"
+  "et": "07:52",
+  "il": "14:52"
  },
  "stats": {
   "trades": 149,
@@ -7580,17 +7572,17 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 909,
+   "bars": 991,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3702.8,
+   "last_price": 3702.6,
    "signals": 1,
    "today_trades": 1,
    "health": {
     "n": 20,
-    "exp": 3.79,
-    "pf": 1.43,
-    "avg_r": 0.1,
+    "exp": 5.0,
+    "pf": 1.6,
+    "avg_r": 0.18,
     "status": "ok"
    },
    "desc": "4 תבניות: חציית ממוצעים / פולבק לגל / החזרת VWAP / פריצת טווח — לשני הכיוונים. סטופ 1.5×ATR, יעדים 1.5R/3R.",
@@ -7605,11 +7597,11 @@
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
    "open": 1,
-   "heat": 9.38,
+   "heat": 9.15,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 1
+    "blocked": 0
    }
   },
   "news": {
@@ -7618,7 +7610,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 8,
    "covered": 0,
-   "updated": "2026-12-17 09:29"
+   "updated": "2026-12-17 14:52"
   }
  },
  "gold_today": {
@@ -8057,25 +8049,25 @@
     "about": "שוק"
    },
    {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Why Stocks Are Slipping into a Bear Market – and 4 Inverse ETFs You Can Use to Protect Yourself and Profit",
-    "url": "https://www.barchart.com/story/news/9317030/why-stocks-are-slipping-into-a-bear-market-and-4-inverse-etfs-you-can-use-to-protect-yourself-and-profit",
-    "src": "Barchart",
-    "time": "2026-12-16 20:18",
+    "title": "Retirees Have a 1,400% Micron Problem to Solve Before They’re Safe",
+    "url": "https://247wallst.com/investing/2026/12/17/retirees-have-a-1400-micron-problem-to-solve-before-theyre-safe/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-17 09:58",
     "about": "שוק"
    },
    {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "The Dow and Nasdaq Have Now Wiped Out All of Their 2026 Gains",
-    "url": "https://247wallst.com/investing/2026/12/16/the-dow-and-nasdaq-have-now-wiped-out-all-of-their-2026-gains/",
-    "src": "24/7 Wall St.",
-    "time": "2026-12-16 19:43",
+    "title": "Zacks Investment Ideas feature highlights: QQQ, TQQQ and NVDA",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-092200670.html",
+    "src": "Zacks",
+    "time": "2026-12-17 09:22",
     "about": "שוק"
    },
    {
@@ -8101,6 +8093,6 @@
     "about": "שוק"
    }
   ],
-  "updated": "2026-12-17 09:29"
+  "updated": "2026-12-17 14:52"
  }
 }
