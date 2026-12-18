@@ -4361,7 +4361,33 @@
  "signals": {
   "swing": [],
   "day": [],
-  "gold": []
+  "gold": [
+   {
+    "kind": "gold",
+    "ticker": "XAUUSD",
+    "side": "short",
+    "state": "WATCH_SELL",
+    "pattern": "המשך מגמה ↓",
+    "price": 3691.5,
+    "entry": 3691.5,
+    "stop": 3697.1,
+    "t1": 3683.14,
+    "t2": 3674.77,
+    "rr1": 1.5,
+    "atr": 3.72,
+    "rsi": 41.9,
+    "vwap": 3692.6,
+    "stop_pct": 0.15,
+    "ounces": 2.43,
+    "notional": 8970.35,
+    "margin": 448.52,
+    "risk_dollars": 13.61,
+    "shares": 2.43,
+    "score": 57,
+    "news": [],
+    "regime_ok": false
+   }
+  ]
  },
  "calendar": {
   "2026-12-17": {
@@ -6418,12 +6444,12 @@
   "all_pct": 29.7
  },
  "rejected": [],
- "updated_utc": "2026-12-18T06:30:54.633050+00:00",
- "updated_israel": "2026-12-18 08:30",
+ "updated_utc": "2026-12-18T06:52:58.381583+00:00",
+ "updated_israel": "2026-12-18 08:52",
  "market": {
   "open": false,
-  "et": "01:30",
-  "il": "08:30"
+  "et": "01:52",
+  "il": "08:52"
  },
  "stats": {
   "trades": 150,
@@ -6682,12 +6708,8 @@
   {
    "t": "FLG",
    "sec": "fintech",
-   "px": 9.47,
-   "trend": -8.8,
-   "rsi": 39,
-   "rvol": 1.2,
-   "df": 0,
-   "state": "none"
+   "state": "no_data",
+   "df": 0
   },
   {
    "t": "RIG",
@@ -7512,7 +7534,7 @@
    "icon": "📈",
    "name": "סוכן הסווינג",
    "domain": "70 מניות ≤$20 · גרף יומי",
-   "with_data": 68,
+   "with_data": 67,
    "signals": 0,
    "health": {
     "n": 13,
@@ -7546,11 +7568,11 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 1113,
+   "bars": 1106,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3695.7,
-   "signals": 0,
+   "last_price": 3691.5,
+   "signals": 1,
    "today_trades": 0,
    "health": {
     "n": 20,
@@ -7584,7 +7606,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 8,
    "covered": 0,
-   "updated": "2026-12-18 08:31"
+   "updated": "2026-12-18 08:53"
   }
  },
  "gold_today": {
@@ -8067,6 +8089,6 @@
     "about": "שוק"
    }
   ],
-  "updated": "2026-12-18 08:31"
+  "updated": "2026-12-18 08:53"
  }
 }
