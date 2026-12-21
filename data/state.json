@@ -3,12 +3,12 @@
  "wallet": {
   "start": 1000.0,
   "cash": 479.891693021627,
-  "equity": 1296.19,
+  "equity": 1285.21,
   "realized_pnl": 297.01,
-  "open_pnl": 13.12,
+  "open_pnl": 2.14,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 29.62,
+  "return_pct": 28.52,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -28,7 +28,7 @@
    "t2": 3688.5,
    "opened": "2026-12-18T19:51:53.341247+02:00",
    "opened_day": "2026-12-18",
-   "risk_open": 29.04,
+   "risk_open": 18.06,
    "fees": 0.0,
    "half_done": false,
    "be_moved": false,
@@ -42,7 +42,7 @@
     "regime_ok": false,
     "notional": 8953.58
    },
-   "last": 3675.1001,
+   "last": 3670.6001,
    "margin": 447.7
   },
   {
@@ -4444,10 +4444,10 @@
     "pivot_high": 9.235,
     "rvol": 1.58,
     "above_ma50_pct": 1.67,
-    "shares": 38,
-    "notional": 355.3,
-    "risk_dollars": 25.72,
-    "risk_pct_actual": 1.98,
+    "shares": 37,
+    "notional": 345.95,
+    "risk_dollars": 25.04,
+    "risk_pct_actual": 1.95,
     "stretch_target": 11.22,
     "score": 71,
     "news": [
@@ -4462,6 +4462,16 @@
       "time": "2026-12-18 15:41"
      },
      {
+      "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
+      "dir": "pos",
+      "tag": null,
+      "sources": 1,
+      "title": "XPeng Is Down 59% From Its January High Despite Record Deliveries. Time to Buy?",
+      "url": "https://www.tikr.com/blog/xpeng-is-down-59-from-its-january-high-despite-record-deliveries-time-to-buy?ref=yahoofinance&tlnk=yf-261218-r6cvcxwg",
+      "src": "TIKR",
+      "time": "2026-12-18 15:00"
+     },
+     {
       "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
       "dir": "neu",
       "tag": null,
@@ -4470,16 +4480,6 @@
       "url": "https://www.tikr.com/blog/musk-calls-china-the-biggest-and-toughest-market-in-the-world-is-teslas-model-y-really-no-1?ref=yahoofinance&tlnk=yf-261218-xfh2jj7c",
       "src": "TIKR",
       "time": "2026-12-18 19:56"
-     },
-     {
-      "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-      "dir": "neu",
-      "tag": null,
-      "sources": 1,
-      "title": "Nio Is Up 8% This Week but Still Down 48% in 2026 Despite Surging Revenue. Can NIO Stock Hit Analysts’ $5 Target by 2028?",
-      "url": "https://247wallst.com/investing/2026/12/18/nio-is-up-8-this-week-but-still-down-48-in-2026-despite-surging-revenue-can-nio-stock-hit-analysts-5-target-by-2028/",
-      "src": "24/7 Wall St.",
-      "time": "2026-12-18 19:55"
      }
     ],
     "regime_ok": false
@@ -4490,23 +4490,23 @@
    {
     "kind": "gold",
     "ticker": "XAUUSD",
-    "side": "long",
-    "state": "WATCH_BUY",
-    "pattern": "המשך מגמה",
-    "price": 3675.1,
-    "entry": 3675.1,
-    "stop": 3671.2,
-    "t1": 3680.93,
-    "t2": 3686.75,
+    "side": "short",
+    "state": "WATCH_SELL",
+    "pattern": "המשך מגמה ↓",
+    "price": 3670.6,
+    "entry": 3670.6,
+    "stop": 3676.1,
+    "t1": 3662.38,
+    "t2": 3654.17,
     "rr1": 1.5,
-    "atr": 2.59,
-    "rsi": 59.2,
-    "vwap": 3667.96,
-    "stop_pct": 0.11,
+    "atr": 3.65,
+    "rsi": 41.1,
+    "vwap": 3675.64,
+    "stop_pct": 0.15,
     "ounces": 2.35,
-    "notional": 8636.49,
-    "margin": 431.82,
-    "risk_dollars": 9.17,
+    "notional": 8625.91,
+    "margin": 431.3,
+    "risk_dollars": 12.92,
     "shares": 2.35,
     "score": 57,
     "news": [],
@@ -6097,6 +6097,10 @@
   [
    "2026-12-19",
    1296.19
+  ],
+  [
+   "2026-12-21",
+   1285.21
   ]
  ],
  "cooldown": {},
@@ -6205,12 +6209,12 @@
    }
   ],
   "boss": {
-   "day": "2026-12-19",
+   "day": "2026-12-21",
    "name": "👹 בוס היום",
-   "target": 103.7,
-   "legend": 259.24,
+   "target": 102.82,
+   "legend": 257.04,
    "done": 0.0,
-   "base": 1296.19,
+   "base": 1285.21,
    "pct": 0,
    "pct_legend": 0,
    "beaten": false,
@@ -6224,9 +6228,9 @@
   "daily_stop_hit": false,
   "weekly_stop_hit": false,
   "day_pnl": 0.0,
-  "week_pnl": 43.07,
-  "daily_limit": -77.77,
-  "weekly_limit": -155.54
+  "week_pnl": 0,
+  "daily_limit": -77.11,
+  "weekly_limit": -154.23
  },
  "log": [
   {
@@ -6564,7 +6568,7 @@
  "periods": {
   "day": 0,
   "week": 43.07,
-  "month": 104.77,
+  "month": 77.65,
   "quarter": 63.89,
   "half": 297.01,
   "year": 297.01,
@@ -6579,12 +6583,12 @@
    "why": "already_open"
   }
  ],
- "updated_utc": "2026-12-19T00:44:17.450577+00:00",
- "updated_israel": "2026-12-19 02:44",
+ "updated_utc": "2026-12-21T07:13:33.331646+00:00",
+ "updated_israel": "2026-12-21 09:13",
  "market": {
   "open": false,
-  "et": "19:44",
-  "il": "02:44"
+  "et": "02:13",
+  "il": "09:13"
  },
  "stats": {
   "trades": 150,
@@ -6600,8 +6604,8 @@
   "close_all": false
  },
  "day_open": {
-  "date": "2026-12-19",
-  "equity": 1296.19
+  "date": "2026-12-21",
+  "equity": 1285.21
  },
  "universe_view": [
   {
@@ -6630,7 +6634,7 @@
    "px": 12.72,
    "trend": 36.2,
    "rsi": 75,
-   "rvol": 4.0,
+   "rvol": 4.1,
    "df": 0,
    "state": "none"
   },
@@ -6776,7 +6780,7 @@
    "px": 21.91,
    "trend": 3.9,
    "rsi": 54,
-   "rvol": 2.2,
+   "rvol": 2.3,
    "df": 0,
    "state": "none"
   },
@@ -6886,7 +6890,7 @@
    "px": 13.64,
    "trend": -13.7,
    "rsi": 39,
-   "rvol": 1.9,
+   "rvol": 2.0,
    "df": 0,
    "state": "none"
   },
@@ -6916,7 +6920,7 @@
    "px": 7.58,
    "trend": -2.9,
    "rsi": 52,
-   "rvol": 2.2,
+   "rvol": 2.3,
    "df": 0,
    "state": "none"
   },
@@ -6946,7 +6950,7 @@
    "px": 3.94,
    "trend": -3.6,
    "rsi": 46,
-   "rvol": 2.5,
+   "rvol": 2.6,
    "df": 0,
    "state": "none"
   },
@@ -6976,7 +6980,7 @@
    "px": 3.41,
    "trend": -0.0,
    "rsi": 47,
-   "rvol": 1.0,
+   "rvol": 1.1,
    "df": 0,
    "state": "none"
   },
@@ -7705,10 +7709,10 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 1308,
+   "bars": 826,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3675.1,
+   "last_price": 3670.6,
    "signals": 1,
    "today_trades": 0,
    "health": {
@@ -7730,7 +7734,7 @@
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
    "open": 2,
-   "heat": 54.76,
+   "heat": 43.78,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
@@ -7743,7 +7747,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 12,
    "covered": 1,
-   "updated": "2026-12-19 02:44"
+   "updated": "2026-12-21 09:13"
   }
  },
  "gold_today": {
@@ -7852,8 +7856,8 @@
    "list": "מעניינות",
    "grp": "06/26",
    "px": 0.63,
-   "trend": -9.1,
-   "rsi": 54,
+   "trend": -9.0,
+   "rsi": 55,
    "rvol": 2.1,
    "near": false
   },
@@ -7892,7 +7896,7 @@
    "list": "מעניינות",
    "grp": "06/26",
    "px": 0.54,
-   "trend": -41.2,
+   "trend": -41.3,
    "rsi": 30,
    "rvol": 2.4,
    "near": false
@@ -8010,7 +8014,7 @@
    "px": 1.52,
    "trend": -19.3,
    "rsi": 47,
-   "rvol": 1.0,
+   "rvol": 1.1,
    "near": false
   },
   {
@@ -8148,6 +8152,16 @@
      "time": "2026-12-18 15:41"
     },
     {
+     "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
+     "dir": "pos",
+     "tag": null,
+     "sources": 1,
+     "title": "XPeng Is Down 59% From Its January High Despite Record Deliveries. Time to Buy?",
+     "url": "https://www.tikr.com/blog/xpeng-is-down-59-from-its-january-high-despite-record-deliveries-time-to-buy?ref=yahoofinance&tlnk=yf-261218-r6cvcxwg",
+     "src": "TIKR",
+     "time": "2026-12-18 15:00"
+    },
+    {
      "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
      "dir": "neu",
      "tag": null,
@@ -8166,16 +8180,6 @@
      "url": "https://247wallst.com/investing/2026/12/18/nio-is-up-8-this-week-but-still-down-48-in-2026-despite-surging-revenue-can-nio-stock-hit-analysts-5-target-by-2028/",
      "src": "24/7 Wall St.",
      "time": "2026-12-18 19:55"
-    },
-    {
-     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-     "dir": "neu",
-     "tag": null,
-     "sources": 1,
-     "title": "Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars",
-     "url": "https://www.investors.com/news/congress-bans-chinese-cars-geely-xpeng-nio-li-auto-tesla/?src=A00220&yptr=yahoo",
-     "src": "Investor's Business Daily",
-     "time": "2026-12-18 18:38"
     }
    ]
   },
@@ -8185,10 +8189,10 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
-    "url": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
+    "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY’s Rate",
+    "url": "https://247wallst.com/investing/etf/2026/12/20/spy-holders-pay-about-687-4-million-a-year-in-fees-spym-tracks-the-same-sp-500-for-less-than-a-quarter-of-spys-rate/",
     "src": "24/7 Wall St.",
-    "time": "2026-12-18 21:32",
+    "time": "2026-12-20 21:33",
     "about": "שוק"
    },
    {
@@ -8196,32 +8200,43 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
-    "url": "https://www.barrons.com/articles/consumer-stocks-christmas-tree-sales-holiday-spending-93354417?siteid=yhoof2&yptr=yahoo",
-    "src": "Barrons.com",
-    "time": "2026-12-18 19:24",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
-    "url": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18",
-    "src": "Trefis",
-    "time": "2026-12-18 18:31",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027",
-    "url": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/",
+    "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+    "url": "https://247wallst.com/investing/2026/12/20/steve-liesman-says-americans-feel-better-than-any-time-since-february-retirees-with-1-million-should-watch-one-number-instead/",
     "src": "24/7 Wall St.",
-    "time": "2026-12-18 17:43",
+    "time": "2026-12-20 18:07",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "He Moves His $1.2 Million 401(k) to Cash at 61 After a Hedge Fund Trader Sees Signs of 1929. That Billionaire Made His Fortune Doing the Opposite",
+    "url": "https://247wallst.com/personal-finance/2026/12/20/he-moves-his-1-2-million-401k-to-cash-at-61-after-a-hedge-fund-trader-sees-signs-of-1929-that-billionaire-made-his-fortune-doing-the-opposite/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-20 18:04",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
+    "url": "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-20 17:13",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
+    "dir": "neg",
+    "tag": null,
+    "sources": 1,
+    "title": "GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts",
+    "url": "https://247wallst.com/investing/2026/12/20/gm-stock-its-defense-arm-will-build-tomahawk-missile-parts/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-20 16:27",
     "about": "שוק"
    },
    {
@@ -8229,10 +8244,10 @@
     "dir": "pos",
     "tag": null,
     "sources": 1,
-    "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
-    "url": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
+    "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
+    "url": "https://247wallst.com/investing/etf/2026/12/19/qqq-is-the-growth-fund-everyone-knows-fidelitys-blue-chip-growth-etf-has-averaged-about-17-4-a-year-since-2020/",
     "src": "24/7 Wall St.",
-    "time": "2026-12-18 22:33",
+    "time": "2026-12-20 00:33",
     "about": "שוק"
    },
    {
@@ -8240,10 +8255,10 @@
     "dir": "pos",
     "tag": null,
     "sources": 1,
-    "title": "Anthropic Stock Soars on Nasdaq-100 Eve",
-    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3?siteid=yhoof2&yptr=yahoo",
-    "src": "The Wall Street Journal",
-    "time": "2026-12-18 21:15",
+    "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+    "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
+    "src": "Stocktwits",
+    "time": "2026-12-19 01:02",
     "about": "שוק"
    },
    {
@@ -8251,24 +8266,13 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Exchange-Traded Funds Advance as US Equities Rise After Midday",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-advance-us-180811122.html",
-    "src": "MT Newswires",
-    "time": "2026-12-18 18:08",
+    "title": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
+    "url": "https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-20 15:23",
     "about": "שוק"
-   },
-   {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
-    "tag": null,
-    "sources": 1,
-    "title": "Arizona Gold & Silver hits high-grade gold as drilling expands – ICYMI",
-    "url": "https://www.proactiveinvestors.com/companies/news/1103850/arizona-gold-silver-hits-high-grade-gold-as-drilling-expands-icymi-1103850.html",
-    "src": "Proactive",
-    "time": "2026-12-18 21:49",
-    "about": "זהב"
    }
   ],
-  "updated": "2026-12-19 02:44"
+  "updated": "2026-12-21 09:13"
  }
 }
