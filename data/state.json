@@ -2,13 +2,13 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 945.051443021626,
-  "equity": 1328.09,
+  "cash": 481.28999302162606,
+  "equity": 1327.7,
   "realized_pnl": 314.47,
-  "open_pnl": 27.56,
+  "open_pnl": 27.17,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 32.81,
+  "return_pct": 32.77,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -44,6 +44,38 @@
    },
    "last": 10.08,
    "margin": 0.0
+  },
+  {
+   "id": "XAUUSD-1797947555",
+   "kind": "gold",
+   "ticker": "XAUUSD",
+   "side": "short",
+   "sector": "other",
+   "qty": 2.58,
+   "qty_left": 2.58,
+   "entry": 3595.05,
+   "stop": 3602.7,
+   "orig_stop": 3602.7,
+   "t1": 3583.97,
+   "t2": 3572.74,
+   "opened": "2026-12-22T15:52:35.100698+02:00",
+   "opened_day": "2026-12-22",
+   "risk_open": 19.35,
+   "fees": 0.0,
+   "half_done": false,
+   "be_moved": false,
+   "score": 62,
+   "pattern": "פולבק לגל ↓",
+   "snap": {
+    "rsi": 44.4,
+    "rvol": null,
+    "score": 62,
+    "stop_pct": 0.21,
+    "regime_ok": false,
+    "notional": 9275.62
+   },
+   "last": 3595.2,
+   "margin": 463.76
   }
  ],
  "closed": [
@@ -4548,19 +4580,19 @@
     "side": "short",
     "state": "SELL_NOW",
     "pattern": "פולבק לגל ↓",
-    "price": 3594.9,
-    "entry": 3594.9,
-    "stop": 3602.4,
-    "t1": 3583.67,
-    "t2": 3572.44,
+    "price": 3595.2,
+    "entry": 3595.2,
+    "stop": 3602.7,
+    "t1": 3583.97,
+    "t2": 3572.74,
     "rr1": 1.5,
     "atr": 4.99,
-    "rsi": 43.9,
+    "rsi": 44.4,
     "vwap": 3605.18,
     "stop_pct": 0.21,
     "ounces": 2.58,
-    "notional": 9274.84,
-    "margin": 463.74,
+    "notional": 9275.62,
+    "margin": 463.78,
     "risk_dollars": 19.35,
     "shares": 2.58,
     "score": 62,
@@ -6185,12 +6217,10 @@
   ],
   [
    "2026-12-22",
-   1328.09
+   1327.7
   ]
  ],
- "cooldown": {
-  "XAUUSD": 1
- },
+ "cooldown": {},
  "game": {
   "xp": 6770,
   "level": 10,
@@ -6300,7 +6330,7 @@
    "name": "👹 בוס היום",
    "target": 103.56,
    "legend": 258.91,
-   "done": 33.56,
+   "done": 33.17,
    "base": 1294.53,
    "pct": 32,
    "pct_legend": 13,
@@ -6316,10 +6346,14 @@
   "weekly_stop_hit": false,
   "day_pnl": 33.56,
   "week_pnl": 17.46,
-  "daily_limit": -79.69,
-  "weekly_limit": -159.37
+  "daily_limit": -79.66,
+  "weekly_limit": -159.32
  },
  "log": [
+  {
+   "t": "2026-12-22 15:52",
+   "m": "OPEN GOLD SHORT XAUUSD x2.58 @ 3595.0500 stop 3602.7 T1 3583.97"
+  },
   {
    "t": "2026-12-22 15:52",
    "m": "EXIT XAUUSD x1.25 @ 3595.7500 (T2) P/L $+22.50 / +1.44R"
@@ -6635,10 +6669,6 @@
   {
    "t": "2026-11-04 03:30",
    "m": "EXIT XAUUSD x2.06 @ 3938.9500 (stop) P/L $-15.45 / -1.02R"
-  },
-  {
-   "t": "2026-11-04 02:52",
-   "m": "OPEN GOLD SHORT XAUUSD x2.06 @ 3931.4500 stop 3938.8 T1 3920.85"
   }
  ],
  "month_open_equity": {
@@ -6663,14 +6693,8 @@
   "all": 314.47,
   "all_pct": 31.45
  },
- "rejected": [
-  {
-   "ticker": "XAUUSD",
-   "kind": "gold",
-   "why": "cooldown_after_loss"
-  }
- ],
- "updated_utc": "2026-12-22T13:52:03.694502+00:00",
+ "rejected": [],
+ "updated_utc": "2026-12-22T13:52:35.100698+00:00",
  "updated_israel": "2026-12-22 15:52",
  "market": {
   "open": false,
@@ -7799,14 +7823,14 @@
    "bars": 931,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3594.9,
+   "last_price": 3595.2,
    "signals": 1,
-   "today_trades": 1,
+   "today_trades": 2,
    "health": {
     "n": 20,
-    "exp": 3.65,
-    "pf": 1.4,
-    "avg_r": 0.1,
+    "exp": 3.37,
+    "pf": 1.37,
+    "avg_r": 0.14,
     "status": "ok"
    },
    "desc": "4 תבניות: חציית ממוצעים / פולבק לגל / החזרת VWAP / פריצת טווח — לשני הכיוונים. סטופ 1.5×ATR, יעדים 1.5R/3R.",
@@ -7814,18 +7838,18 @@
     "trades": 2,
     "pnl": 33.56
    },
-   "open_now": 0
+   "open_now": 1
   },
   "guard": {
    "icon": "🛡️",
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
-   "open": 1,
-   "heat": 53.46,
+   "open": 2,
+   "heat": 72.81,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 1
+    "blocked": 0
    }
   },
   "news": {
@@ -7839,7 +7863,7 @@
  },
  "gold_today": {
   "date": "2026-12-22",
-  "count": 1
+  "count": 2
  },
  "health": {
   "swing": {
