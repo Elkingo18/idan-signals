@@ -2,13 +2,13 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 459.7689430216261,
-  "equity": 1294.15,
-  "realized_pnl": 280.91,
-  "open_pnl": 27.19,
+  "cash": 945.051443021626,
+  "equity": 1328.09,
+  "realized_pnl": 314.47,
+  "open_pnl": 27.56,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 29.42,
+  "return_pct": 32.81,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -44,27 +44,13 @@
    },
    "last": 10.08,
    "margin": 0.0
-  },
+  }
+ ],
+ "closed": [
   {
-   "id": "XAUUSD-1797925297",
-   "kind": "gold",
    "ticker": "XAUUSD",
+   "kind": "gold",
    "side": "short",
-   "sector": "other",
-   "qty": 2.5,
-   "qty_left": 2.5,
-   "entry": 3613.75,
-   "stop": 3620.0,
-   "orig_stop": 3620.0,
-   "t1": 3604.75,
-   "t2": 3595.6,
-   "opened": "2026-12-22T09:41:37.621964+02:00",
-   "opened_day": "2026-12-22",
-   "risk_open": 15.25,
-   "fees": 0.0,
-   "half_done": false,
-   "be_moved": false,
-   "score": 62,
    "pattern": "פולבק לגל ↓",
    "snap": {
     "rsi": 43.8,
@@ -74,11 +60,51 @@
     "regime_ok": false,
     "notional": 9034.75
    },
-   "last": 3613.8999,
-   "margin": 451.72
-  }
- ],
- "closed": [
+   "stop": 3620.0,
+   "t1": 3604.75,
+   "t2": 3595.6,
+   "fees": 0.0,
+   "qty": 1.25,
+   "entry": 3613.75,
+   "exit": 3595.75,
+   "pnl": 22.5,
+   "r": 1.44,
+   "reason": "T2",
+   "opened": "2026-12-22T09:41:37.621964+02:00",
+   "closed": "2026-12-22T15:52:03.694502+02:00",
+   "day": "2026-12-22",
+   "held_days": 0,
+   "followed_rules": true
+  },
+  {
+   "ticker": "XAUUSD",
+   "kind": "gold",
+   "side": "short",
+   "pattern": "פולבק לגל ↓",
+   "snap": {
+    "rsi": 43.8,
+    "rvol": null,
+    "score": 62,
+    "stop_pct": 0.17,
+    "regime_ok": false,
+    "notional": 9034.75
+   },
+   "stop": 3620.0,
+   "t1": 3604.75,
+   "t2": 3595.6,
+   "fees": 0.0,
+   "qty": 1.25,
+   "entry": 3613.75,
+   "exit": 3604.9,
+   "pnl": 11.06,
+   "r": 0.71,
+   "reason": "T1_half",
+   "opened": "2026-12-22T09:41:37.621964+02:00",
+   "closed": "2026-12-22T15:52:03.694502+02:00",
+   "day": "2026-12-22",
+   "held_days": 0,
+   "followed_rules": true
+  },
   {
    "ticker": "XAUUSD",
    "kind": "gold",
@@ -4473,10 +4499,10 @@
     "pivot_high": 10.58,
     "rvol": 0.91,
     "above_ma50_pct": 0.81,
-    "shares": 42,
-    "notional": 444.36,
-    "risk_dollars": 15.48,
-    "risk_pct_actual": 1.2,
+    "shares": 43,
+    "notional": 454.94,
+    "risk_dollars": 15.85,
+    "risk_pct_actual": 1.19,
     "stretch_target": 12.7,
     "score": 63,
     "news": [
@@ -4522,21 +4548,21 @@
     "side": "short",
     "state": "SELL_NOW",
     "pattern": "פולבק לגל ↓",
-    "price": 3613.9,
-    "entry": 3613.9,
-    "stop": 3620.0,
-    "t1": 3604.75,
-    "t2": 3595.6,
+    "price": 3594.9,
+    "entry": 3594.9,
+    "stop": 3602.4,
+    "t1": 3583.67,
+    "t2": 3572.44,
     "rr1": 1.5,
-    "atr": 4.07,
-    "rsi": 43.8,
-    "vwap": 3615.73,
-    "stop_pct": 0.17,
-    "ounces": 2.5,
-    "notional": 9034.75,
-    "margin": 451.74,
-    "risk_dollars": 15.25,
-    "shares": 2.5,
+    "atr": 4.99,
+    "rsi": 43.9,
+    "vwap": 3605.18,
+    "stop_pct": 0.21,
+    "ounces": 2.58,
+    "notional": 9274.84,
+    "margin": 463.74,
+    "risk_dollars": 19.35,
+    "shares": 2.58,
     "score": 62,
     "news": [],
     "regime_ok": false
@@ -4544,6 +4570,19 @@
   ]
  },
  "calendar": {
+  "2026-12-22": {
+   "pnl": 33.56,
+   "trades": 2,
+   "wins": 2,
+   "losses": 0,
+   "r": 2.15,
+   "tickers": [
+    "XAUUSD"
+   ],
+   "breaks": 0,
+   "discipline": 100,
+   "status": "green"
+  },
   "2026-12-21": {
    "pnl": -16.1,
    "trades": 1,
@@ -6146,14 +6185,16 @@
   ],
   [
    "2026-12-22",
-   1294.15
+   1328.09
   ]
  ],
- "cooldown": {},
+ "cooldown": {
+  "XAUUSD": 1
+ },
  "game": {
-  "xp": 6655,
+  "xp": 6770,
   "level": 10,
-  "streak": 0,
+  "streak": 1,
   "best_streak": 8,
   "badges": [
    {
@@ -6240,7 +6281,7 @@
    },
    {
     "t": "לסיים את היום ירוק",
-    "done": false,
+    "done": true,
     "xp": 20
    },
    {
@@ -6259,26 +6300,38 @@
    "name": "👹 בוס היום",
    "target": 103.56,
    "legend": 258.91,
-   "done": -0.38,
+   "done": 33.56,
    "base": 1294.53,
-   "pct": 0,
-   "pct_legend": 0,
+   "pct": 32,
+   "pct_legend": 13,
    "beaten": false,
    "legendary": false
   },
   "level_name": "🌌 מיתולוגי",
-  "xp_this_level": 1878,
+  "xp_this_level": 1993,
   "xp_next_level": 0
  },
  "halts": {
   "daily_stop_hit": false,
   "weekly_stop_hit": false,
-  "day_pnl": 0.0,
-  "week_pnl": -16.1,
-  "daily_limit": -77.65,
-  "weekly_limit": -155.3
+  "day_pnl": 33.56,
+  "week_pnl": 17.46,
+  "daily_limit": -79.69,
+  "weekly_limit": -159.37
  },
  "log": [
+  {
+   "t": "2026-12-22 15:52",
+   "m": "EXIT XAUUSD x1.25 @ 3595.7500 (T2) P/L $+22.50 / +1.44R"
+  },
+  {
+   "t": "2026-12-22 15:52",
+   "m": "BE XAUUSD stop -> breakeven 3613.75"
+  },
+  {
+   "t": "2026-12-22 15:52",
+   "m": "EXIT XAUUSD x1.25 @ 3604.9000 (T1_half) P/L $+11.06 / +0.71R"
+  },
   {
    "t": "2026-12-22 09:41",
    "m": "OPEN GOLD SHORT XAUUSD x2.5 @ 3613.7500 stop 3620.0 T1 3604.75"
@@ -6586,18 +6639,6 @@
   {
    "t": "2026-11-04 02:52",
    "m": "OPEN GOLD SHORT XAUUSD x2.06 @ 3931.4500 stop 3938.8 T1 3920.85"
-  },
-  {
-   "t": "2026-11-02 17:38",
-   "m": "EXIT XAUUSD x2.09 @ 3920.8500 (stop) P/L $-11.29 / -1.03R"
-  },
-  {
-   "t": "2026-11-02 09:38",
-   "m": "OPEN GOLD SHORT XAUUSD x2.09 @ 3915.4500 stop 3920.7 T1 3908.02"
-  },
-  {
-   "t": "2026-10-31 00:37",
-   "m": "EXIT VTRS x22 @ 19.0255 (time_stop) P/L $+7.06 / +0.40R"
   }
  ],
  "month_open_equity": {
@@ -6612,30 +6653,36 @@
   "spy": 731.48
  },
  "periods": {
-  "day": 0,
-  "week": 38.51,
-  "month": 38.23,
-  "quarter": 47.79,
-  "half": 280.91,
-  "year": 280.91,
-  "two_year": 280.91,
-  "all": 280.91,
-  "all_pct": 28.09
+  "day": 33.56,
+  "week": 72.07,
+  "month": 71.79,
+  "quarter": 81.35,
+  "half": 314.47,
+  "year": 314.47,
+  "two_year": 314.47,
+  "all": 314.47,
+  "all_pct": 31.45
  },
- "rejected": [],
- "updated_utc": "2026-12-22T07:41:37.621964+00:00",
- "updated_israel": "2026-12-22 09:41",
+ "rejected": [
+  {
+   "ticker": "XAUUSD",
+   "kind": "gold",
+   "why": "cooldown_after_loss"
+  }
+ ],
+ "updated_utc": "2026-12-22T13:52:03.694502+00:00",
+ "updated_israel": "2026-12-22 15:52",
  "market": {
   "open": false,
-  "et": "02:41",
-  "il": "09:41"
+  "et": "08:52",
+  "il": "15:52"
  },
  "stats": {
-  "trades": 151,
-  "win_rate": 60.3,
-  "pf": 1.31,
-  "avg_r": 0.14,
-  "expectancy": 1.86,
+  "trades": 153,
+  "win_rate": 60.8,
+  "pf": 1.35,
+  "avg_r": 0.15,
+  "expectancy": 2.06,
   "best": 50.59,
   "worst": -53.04
  },
@@ -7749,10 +7796,10 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 845,
+   "bars": 931,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3613.9,
+   "last_price": 3594.9,
    "signals": 1,
    "today_trades": 1,
    "health": {
@@ -7764,21 +7811,21 @@
    },
    "desc": "4 תבניות: חציית ממוצעים / פולבק לגל / החזרת VWAP / פריצת טווח — לשני הכיוונים. סטופ 1.5×ATR, יעדים 1.5R/3R.",
    "today": {
-    "trades": 0,
-    "pnl": 0
+    "trades": 2,
+    "pnl": 33.56
    },
-   "open_now": 1
+   "open_now": 0
   },
   "guard": {
    "icon": "🛡️",
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
-   "open": 2,
-   "heat": 68.71,
+   "open": 1,
+   "heat": 53.46,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 0
+    "blocked": 1
    }
   },
   "news": {
@@ -7787,7 +7834,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 16,
    "covered": 2,
-   "updated": "2026-12-22 09:41"
+   "updated": "2026-12-22 15:52"
   }
  },
  "gold_today": {
@@ -7804,9 +7851,9 @@
   },
   "gold": {
    "n": 20,
-   "exp": 3.65,
-   "pf": 1.4,
-   "avg_r": 0.1,
+   "exp": 3.37,
+   "pf": 1.37,
+   "avg_r": 0.14,
    "status": "ok"
   },
   "day": {
@@ -8186,20 +8233,20 @@
      "dir": "pos",
      "tag": null,
      "sources": 1,
+     "title": "NIO Just Gained 12% in a Month: Take Profits, or Buy More?",
+     "url": "https://www.tikr.com/blog/nio-just-gained-12-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-53xvcgxq",
+     "src": "TIKR",
+     "time": "2026-12-22 11:51"
+    },
+    {
+     "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
+     "dir": "pos",
+     "tag": null,
+     "sources": 1,
      "title": "XPeng (XPEV) Shares Jumped, What Is Behind The Fresh Attention?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/xpeng-xpev-shares-jumped-behind-010814008.html",
      "src": "Simply Wall St.",
      "time": "2026-12-22 01:08"
-    },
-    {
-     "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
-     "dir": "neg",
-     "tag": null,
-     "sources": 1,
-     "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Friday Trading",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154108043.html",
-     "src": "MT Newswires",
-     "time": "2026-12-18 15:41"
     },
     {
      "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
@@ -8267,14 +8314,14 @@
   },
   "market": [
    {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
+    "summary": "דיווח חיובי · עדכון דיבידנד · מקור יחיד — לקחת בזהירות",
     "dir": "pos",
-    "tag": null,
+    "tag": "דיבידנד",
     "sources": 1,
-    "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV",
-    "src": "Stocktwits",
-    "time": "2026-12-22 00:17",
+    "title": "5 Dividend ETFs That Beat the S&P 500 in 2026",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-etfs-beat-p-120000455.html",
+    "src": "Zacks",
+    "time": "2026-12-22 12:00",
     "about": "שוק"
    },
    {
@@ -8282,32 +8329,32 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
-    "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj",
-    "src": "Stocktwits",
-    "time": "2026-12-21 22:17",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "He’s Gen X and Has Survived Three Market Crashes, So at 58 He Keeps His $800,000 401(k) in Cash. Playing It Safe Costs Him About $308,000 Before He Even Retires",
-    "url": "https://247wallst.com/personal-finance/2026/12/21/hes-gen-x-and-has-survived-three-market-crashes-so-at-58-he-keeps-his-800000-401k-in-cash-playing-it-safe-costs-him-about-308000-before-he-even-retires/",
-    "src": "24/7 Wall St.",
-    "time": "2026-12-21 22:01",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "The S&P 500 Rose 1% Three Days Straight",
-    "url": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21",
+    "title": "S&P 500 Outlook: Is the AI Exit Overdone, or Are Defensives the Trap?",
+    "url": "https://www.trefis.com/stock/spy/articles/637461/sp-500-outlook-is-the-ai-exit-overdone-or-are-defensives-the-trap/2026-12-22",
     "src": "Trefis",
-    "time": "2026-12-21 20:50",
+    "time": "2026-12-22 13:32",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "When Santa Skips Wall Street, What History Says About the January That Follows",
+    "url": "https://247wallst.com/investing/2026/12/22/when-santa-skips-wall-street-what-history-says-about-the-january-that-follows/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-22 13:04",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "Kevin Warsh May Kill the Fed’s Dot Plot. It Was Badly Wrong in 6 of 14 Years",
+    "url": "https://247wallst.com/investing/2026/12/22/kevin-warsh-may-kill-the-feds-dot-plot-it-was-badly-wrong-in-6-of-14-years/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-22 12:02",
     "about": "שוק"
    },
    {
@@ -8348,13 +8395,13 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Why Anthropic Stock Is Down Today",
-    "url": "https://www.fool.com/investing/2026/12/21/why-anthropic-stock-is-down-today/",
-    "src": "Motley Fool",
-    "time": "2026-12-21 17:50",
-    "about": "שוק"
+    "title": "Gold hit a wall in 2026 — here's where strategists think it's headed next year",
+    "url": "https://finance.yahoo.com/markets/article/gold-hit-a-wall-in-2026-this-is-what-wall-street-sees-for-the-precious-metal-in-2027-130432939.html",
+    "src": "Yahoo Finance",
+    "time": "2026-12-22 13:04",
+    "about": "זהב"
    }
   ],
-  "updated": "2026-12-22 09:41"
+  "updated": "2026-12-22 15:52"
  }
 }
