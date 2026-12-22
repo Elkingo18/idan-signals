@@ -2,13 +2,13 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 911.4876930216261,
-  "equity": 1294.53,
+  "cash": 459.7689430216261,
+  "equity": 1294.15,
   "realized_pnl": 280.91,
-  "open_pnl": 27.56,
+  "open_pnl": 27.19,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 29.45,
+  "return_pct": 29.42,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -44,6 +44,38 @@
    },
    "last": 10.08,
    "margin": 0.0
+  },
+  {
+   "id": "XAUUSD-1797925297",
+   "kind": "gold",
+   "ticker": "XAUUSD",
+   "side": "short",
+   "sector": "other",
+   "qty": 2.5,
+   "qty_left": 2.5,
+   "entry": 3613.75,
+   "stop": 3620.0,
+   "orig_stop": 3620.0,
+   "t1": 3604.75,
+   "t2": 3595.6,
+   "opened": "2026-12-22T09:41:37.621964+02:00",
+   "opened_day": "2026-12-22",
+   "risk_open": 15.25,
+   "fees": 0.0,
+   "half_done": false,
+   "be_moved": false,
+   "score": 62,
+   "pattern": "פולבק לגל ↓",
+   "snap": {
+    "rsi": 43.8,
+    "rvol": null,
+    "score": 62,
+    "stop_pct": 0.17,
+    "regime_ok": false,
+    "notional": 9034.75
+   },
+   "last": 3613.8999,
+   "margin": 451.72
   }
  ],
  "closed": [
@@ -4483,7 +4515,33 @@
    }
   ],
   "day": [],
-  "gold": []
+  "gold": [
+   {
+    "kind": "gold",
+    "ticker": "XAUUSD",
+    "side": "short",
+    "state": "SELL_NOW",
+    "pattern": "פולבק לגל ↓",
+    "price": 3613.9,
+    "entry": 3613.9,
+    "stop": 3620.0,
+    "t1": 3604.75,
+    "t2": 3595.6,
+    "rr1": 1.5,
+    "atr": 4.07,
+    "rsi": 43.8,
+    "vwap": 3615.73,
+    "stop_pct": 0.17,
+    "ounces": 2.5,
+    "notional": 9034.75,
+    "margin": 451.74,
+    "risk_dollars": 15.25,
+    "shares": 2.5,
+    "score": 62,
+    "news": [],
+    "regime_ok": false
+   }
+  ]
  },
  "calendar": {
   "2026-12-21": {
@@ -6088,7 +6146,7 @@
   ],
   [
    "2026-12-22",
-   1294.53
+   1294.15
   ]
  ],
  "cooldown": {},
@@ -6201,7 +6259,7 @@
    "name": "👹 בוס היום",
    "target": 103.56,
    "legend": 258.91,
-   "done": 0.0,
+   "done": -0.38,
    "base": 1294.53,
    "pct": 0,
    "pct_legend": 0,
@@ -6217,10 +6275,14 @@
   "weekly_stop_hit": false,
   "day_pnl": 0.0,
   "week_pnl": -16.1,
-  "daily_limit": -77.67,
-  "weekly_limit": -155.34
+  "daily_limit": -77.65,
+  "weekly_limit": -155.3
  },
  "log": [
+  {
+   "t": "2026-12-22 09:41",
+   "m": "OPEN GOLD SHORT XAUUSD x2.5 @ 3613.7500 stop 3620.0 T1 3604.75"
+  },
   {
    "t": "2026-12-21 16:57",
    "m": "EXIT XAUUSD x2.44 @ 3663.0500 (stop) P/L $-16.10 / -1.02R"
@@ -6536,10 +6598,6 @@
   {
    "t": "2026-10-31 00:37",
    "m": "EXIT VTRS x22 @ 19.0255 (time_stop) P/L $+7.06 / +0.40R"
-  },
-  {
-   "t": "2026-10-30 09:04",
-   "m": "EXIT XAUUSD x1.01 @ 4014.4000 (T2) P/L $+14.39 / +1.42R"
   }
  ],
  "month_open_equity": {
@@ -6565,12 +6623,12 @@
   "all_pct": 28.09
  },
  "rejected": [],
- "updated_utc": "2026-12-22T07:30:12.033848+00:00",
- "updated_israel": "2026-12-22 09:30",
+ "updated_utc": "2026-12-22T07:41:37.621964+00:00",
+ "updated_israel": "2026-12-22 09:41",
  "market": {
   "open": false,
-  "et": "02:30",
-  "il": "09:30"
+  "et": "02:41",
+  "il": "09:41"
  },
  "stats": {
   "trades": 151,
@@ -7691,12 +7749,12 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 855,
+   "bars": 845,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3618.0,
-   "signals": 0,
-   "today_trades": 0,
+   "last_price": 3613.9,
+   "signals": 1,
+   "today_trades": 1,
    "health": {
     "n": 20,
     "exp": 3.65,
@@ -7709,14 +7767,14 @@
     "trades": 0,
     "pnl": 0
    },
-   "open_now": 0
+   "open_now": 1
   },
   "guard": {
    "icon": "🛡️",
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
-   "open": 1,
-   "heat": 53.46,
+   "open": 2,
+   "heat": 68.71,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
@@ -7729,11 +7787,11 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 16,
    "covered": 2,
-   "updated": "2026-12-22 09:30"
+   "updated": "2026-12-22 09:41"
   }
  },
  "gold_today": {
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "count": 1
  },
  "health": {
@@ -8297,6 +8355,6 @@
     "about": "שוק"
    }
   ],
-  "updated": "2026-12-22 09:30"
+  "updated": "2026-12-22 09:41"
  }
 }
