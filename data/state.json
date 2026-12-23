@@ -4599,7 +4599,33 @@
    }
   ],
   "day": [],
-  "gold": []
+  "gold": [
+   {
+    "kind": "gold",
+    "ticker": "XAUUSD",
+    "side": "long",
+    "state": "BUY_NOW",
+    "pattern": "חציית ממוצעים",
+    "price": 3612.1,
+    "entry": 3612.1,
+    "stop": 3606.7,
+    "t1": 3620.2,
+    "t2": 3628.3,
+    "rr1": 1.5,
+    "atr": 3.6,
+    "rsi": 57.1,
+    "vwap": 3606.47,
+    "stop_pct": 0.15,
+    "ounces": 2.51,
+    "notional": 9066.37,
+    "margin": 453.32,
+    "risk_dollars": 13.55,
+    "shares": 2.51,
+    "score": 63,
+    "news": [],
+    "regime_ok": false
+   }
+  ]
  },
  "calendar": {
   "2026-12-23": {
@@ -6238,7 +6264,7 @@
   ]
  ],
  "cooldown": {
-  "XAUUSD": 3
+  "XAUUSD": 2
  },
  "game": {
   "xp": 6815,
@@ -6712,13 +6738,19 @@
   "all": 282.25,
   "all_pct": 28.23
  },
- "rejected": [],
- "updated_utc": "2026-12-23T07:11:49.312962+00:00",
- "updated_israel": "2026-12-23 09:11",
+ "rejected": [
+  {
+   "ticker": "XAUUSD",
+   "kind": "gold",
+   "why": "cooldown_after_loss"
+  }
+ ],
+ "updated_utc": "2026-12-23T07:30:25.132963+00:00",
+ "updated_israel": "2026-12-23 09:30",
  "market": {
   "open": false,
-  "et": "02:11",
-  "il": "09:11"
+  "et": "02:30",
+  "il": "09:30"
  },
  "stats": {
   "trades": 155,
@@ -7839,16 +7871,16 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 830,
+   "bars": 834,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3611.8,
-   "signals": 0,
+   "last_price": 3612.1,
+   "signals": 1,
    "today_trades": 1,
    "health": {
     "n": 20,
-    "exp": 3.27,
-    "pf": 1.35,
+    "exp": 3.61,
+    "pf": 1.4,
     "avg_r": 0.14,
     "status": "ok"
    },
@@ -7868,7 +7900,7 @@
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 0
+    "blocked": 1
    }
   },
   "news": {
@@ -7877,7 +7909,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 16,
    "covered": 2,
-   "updated": "2026-12-23 09:11"
+   "updated": "2026-12-23 09:30"
   }
  },
  "gold_today": {
@@ -8438,13 +8470,13 @@
     "dir": "pos",
     "tag": null,
     "sources": 1,
-    "title": "Seabridge Gold (TSX:SEA) Rallies On Analyst Optimism But Is The Valuation Already Priced In",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-tsx-sea-rallies-060907794.html",
-    "src": "Simply Wall St.",
-    "time": "2026-12-23 06:09",
+    "title": "Metals One targets Barbrook gold production in 2027 following court victory - ICYMI",
+    "url": "https://www.proactiveinvestors.com/companies/news/1104007/metals-one-targets-barbrook-gold-production-in-2027-following-court-victory-icymi-1104007.html",
+    "src": "Proactive",
+    "time": "2026-12-23 07:00",
     "about": "זהב"
    }
   ],
-  "updated": "2026-12-23 09:11"
+  "updated": "2026-12-23 09:30"
  }
 }
