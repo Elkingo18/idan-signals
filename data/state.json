@@ -4565,6 +4565,16 @@
     "score": 63,
     "news": [
      {
+      "summary": "דיווח חיובי · חוזה או הזמנה חדשה · מקור יחיד — לקחת בזהירות",
+      "dir": "pos",
+      "tag": "חוזה",
+      "sources": 1,
+      "title": "Strabag wins $245m contracts for university and road projects in Italy",
+      "url": "https://www.worldconstructionnetwork.com/news/strabag-contracts-university-road-italy/",
+      "src": "World Construction Network",
+      "time": "2026-12-23 10:28"
+     },
+     {
       "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
       "dir": "pos",
       "tag": null,
@@ -4583,16 +4593,6 @@
       "url": "https://finance.yahoo.com/technology/articles/nokias-long-term-bt-deal-153500208.html",
       "src": "Zacks",
       "time": "2026-12-17 15:35"
-     },
-     {
-      "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-      "dir": "neu",
-      "tag": null,
-      "sources": 1,
-      "title": "Gogo (GOGO) Stock Gets Fair Value Trim As Analysts Weigh SpaceX Competition",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gogo-gogo-stock-gets-fair-011228599.html",
-      "src": "Simply Wall St.",
-      "time": "2026-12-19 01:12"
      }
     ],
     "regime_ok": false
@@ -4603,25 +4603,25 @@
    {
     "kind": "gold",
     "ticker": "XAUUSD",
-    "side": "long",
-    "state": "BUY_NOW",
-    "pattern": "חציית ממוצעים",
-    "price": 3612.1,
-    "entry": 3612.1,
-    "stop": 3606.7,
-    "t1": 3620.2,
-    "t2": 3628.3,
+    "side": "short",
+    "state": "WATCH_SELL",
+    "pattern": "המשך מגמה ↓",
+    "price": 3615.2,
+    "entry": 3615.2,
+    "stop": 3620.0,
+    "t1": 3608.03,
+    "t2": 3600.87,
     "rr1": 1.5,
-    "atr": 3.6,
-    "rsi": 57.1,
-    "vwap": 3606.47,
-    "stop_pct": 0.15,
-    "ounces": 2.51,
-    "notional": 9066.37,
-    "margin": 453.32,
-    "risk_dollars": 13.55,
-    "shares": 2.51,
-    "score": 63,
+    "atr": 3.18,
+    "rsi": 47.9,
+    "vwap": 3616.25,
+    "stop_pct": 0.13,
+    "ounces": 2.5,
+    "notional": 9038.0,
+    "margin": 451.9,
+    "risk_dollars": 12.0,
+    "shares": 2.5,
+    "score": 51,
     "news": [],
     "regime_ok": false
    }
@@ -6264,7 +6264,7 @@
   ]
  ],
  "cooldown": {
-  "XAUUSD": 2
+  "XAUUSD": 1
  },
  "game": {
   "xp": 6815,
@@ -6738,19 +6738,13 @@
   "all": 282.25,
   "all_pct": 28.23
  },
- "rejected": [
-  {
-   "ticker": "XAUUSD",
-   "kind": "gold",
-   "why": "cooldown_after_loss"
-  }
- ],
- "updated_utc": "2026-12-23T07:30:25.132963+00:00",
- "updated_israel": "2026-12-23 09:30",
+ "rejected": [],
+ "updated_utc": "2026-12-23T13:36:09.527619+00:00",
+ "updated_israel": "2026-12-23 15:36",
  "market": {
   "open": false,
-  "et": "02:30",
-  "il": "09:30"
+  "et": "08:36",
+  "il": "15:36"
  },
  "stats": {
   "trades": 155,
@@ -7871,10 +7865,10 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 834,
+   "bars": 928,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3612.1,
+   "last_price": 3615.2,
    "signals": 1,
    "today_trades": 1,
    "health": {
@@ -7900,7 +7894,7 @@
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 1
+    "blocked": 0
    }
   },
   "news": {
@@ -7909,7 +7903,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 16,
    "covered": 2,
-   "updated": "2026-12-23 09:30"
+   "updated": "2026-12-23 15:36"
   }
  },
  "gold_today": {
@@ -8314,24 +8308,24 @@
      "time": "2026-12-22 15:30"
     },
     {
-     "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-     "dir": "pos",
+     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+     "dir": "neu",
      "tag": null,
      "sources": 1,
-     "title": "NIO Just Gained 12% in a Month: Take Profits, or Buy More?",
-     "url": "https://www.tikr.com/blog/nio-just-gained-12-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-53xvcgxq",
-     "src": "TIKR",
-     "time": "2026-12-22 11:51"
+     "title": "Electric Vehicles Update - AI Technologies Driving Innovations in Autonomous Driving and Robotics",
+     "url": "https://finance.yahoo.com/technology/ai/articles/electric-vehicles-ai-technologies-driving-123729382.html",
+     "src": "Simply Wall St.",
+     "time": "2026-12-23 12:37"
     },
     {
-     "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-     "dir": "pos",
+     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+     "dir": "neu",
      "tag": null,
      "sources": 1,
-     "title": "XPeng (XPEV) Shares Jumped, What Is Behind The Fresh Attention?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/xpeng-xpev-shares-jumped-behind-010814008.html",
-     "src": "Simply Wall St.",
-     "time": "2026-12-22 01:08"
+     "title": "The Zacks Analyst Blog Highlights Tesla, J&J XPeng and Li Auto",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-072600547.html",
+     "src": "Zacks",
+     "time": "2026-12-23 07:26"
     },
     {
      "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
@@ -8345,6 +8339,16 @@
     }
    ],
    "ERIC": [
+    {
+     "summary": "דיווח חיובי · חוזה או הזמנה חדשה · מקור יחיד — לקחת בזהירות",
+     "dir": "pos",
+     "tag": "חוזה",
+     "sources": 1,
+     "title": "Strabag wins $245m contracts for university and road projects in Italy",
+     "url": "https://www.worldconstructionnetwork.com/news/strabag-contracts-university-road-italy/",
+     "src": "World Construction Network",
+     "time": "2026-12-23 10:28"
+    },
     {
      "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
      "dir": "pos",
@@ -8374,16 +8378,6 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/gogo-gogo-stock-gets-fair-011228599.html",
      "src": "Simply Wall St.",
      "time": "2026-12-19 01:12"
-    },
-    {
-     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-     "dir": "neu",
-     "tag": null,
-     "sources": 1,
-     "title": "European Equities Traded in the US as American Depositary Receipts Rise Friday",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/european-equities-traded-us-american-162203991.html",
-     "src": "MT Newswires",
-     "time": "2026-12-18 16:22"
     }
    ]
   },
@@ -8400,14 +8394,25 @@
     "about": "שוק"
    },
    {
-    "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
-    "dir": "neg",
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: ‘Serious Money’",
-    "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-could-20-203005268.html",
-    "src": "Benzinga",
-    "time": "2026-12-22 20:30",
+    "title": "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22",
+    "url": "https://247wallst.com/investing/2026/12/23/own-an-sp-500-index-fund-nvidia-stock-alone-was-more-than-half-of-your-loss-on-dec-22/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-23 12:07",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+    "url": "https://finance.yahoo.com/markets/options/articles/5-artificial-intelligence-etfs-surpassed-120000685.html",
+    "src": "Zacks",
+    "time": "2026-12-23 12:00",
     "about": "שוק"
    },
    {
@@ -8419,28 +8424,6 @@
     "url": "https://www.trefis.com/stock/spy/articles/637751/is-2-million-enough-to-retire-at-65/2026-12-22",
     "src": "Trefis",
     "time": "2026-12-22 20:50",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "Is 65 Too Late For A Roth Conversion?",
-    "url": "https://www.trefis.com/stock/spy/articles/637732/is-65-too-late-for-a-roth-conversion/2026-12-22",
-    "src": "Trefis",
-    "time": "2026-12-22 20:40",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
-    "dir": "neg",
-    "tag": null,
-    "sources": 1,
-    "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-181021631.html",
-    "src": "MT Newswires",
-    "time": "2026-12-22 18:10",
     "about": "שוק"
    },
    {
@@ -8470,13 +8453,24 @@
     "dir": "pos",
     "tag": null,
     "sources": 1,
-    "title": "Metals One targets Barbrook gold production in 2027 following court victory - ICYMI",
-    "url": "https://www.proactiveinvestors.com/companies/news/1104007/metals-one-targets-barbrook-gold-production-in-2027-following-court-victory-icymi-1104007.html",
-    "src": "Proactive",
-    "time": "2026-12-23 07:00",
+    "title": "TSX futures edge higher ahead of key U.S. inflation data",
+    "url": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-edge-higher-ahead-131212851.html",
+    "src": "Investing.com",
+    "time": "2026-12-23 13:12",
+    "about": "זהב"
+   },
+   {
+    "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
+    "dir": "neg",
+    "tag": null,
+    "sources": 1,
+    "title": "Silver price today, Wednesday, December 23, 2026:  Silver slides 39.5% since last year",
+    "url": "https://finance.yahoo.com/personal-finance/investing/article/silver-price-today-wednesday-december-23-2026-silver-slides-395-since-last-year-123717042.html",
+    "src": "Yahoo Personal Finance",
+    "time": "2026-12-23 12:37",
     "about": "זהב"
    }
   ],
-  "updated": "2026-12-23 09:30"
+  "updated": "2026-12-23 15:36"
  }
 }
