@@ -2,37 +2,22 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 912.8292930216273,
-  "equity": 1278.77,
-  "realized_pnl": 282.25,
-  "open_pnl": 10.46,
+  "cash": 1277.5863273682078,
+  "equity": 1277.59,
+  "realized_pnl": 291.53,
+  "open_pnl": 0.0,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 27.88,
+  "return_pct": 27.76,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
- "positions": [
+ "positions": [],
+ "closed": [
   {
-   "id": "XPEV-1797630748",
-   "kind": "swing",
    "ticker": "XPEV",
+   "kind": "swing",
    "side": "long",
-   "sector": "ev",
-   "qty": 38,
-   "qty_left": 38,
-   "entry": 9.3547,
-   "stop": 8.6731,
-   "orig_stop": 8.6731,
-   "t1": 10.7038,
-   "t2": 11.7191,
-   "opened": "2026-12-18T23:52:28.410352+02:00",
-   "opened_day": "2026-12-18",
-   "risk_open": 36.36,
-   "fees": 1.0,
-   "half_done": false,
-   "be_moved": false,
-   "score": 71,
    "pattern": null,
    "snap": {
     "rsi": 55.7,
@@ -42,11 +27,22 @@
     "regime_ok": false,
     "notional": 355.3
    },
-   "last": 9.63,
-   "margin": 0.0
-  }
- ],
- "closed": [
+   "stop": 8.6731,
+   "t1": 10.7038,
+   "t2": 11.7191,
+   "fees": 2.0,
+   "qty": 38,
+   "entry": 9.3547,
+   "exit": 9.6252,
+   "pnl": 9.28,
+   "r": 0.36,
+   "reason": "time_stop",
+   "opened": "2026-12-18T23:52:28.410352+02:00",
+   "closed": "2026-12-28T10:01:49.659767+02:00",
+   "day": "2026-12-28",
+   "held_days": 10,
+   "followed_rules": true
+  },
   {
    "ticker": "XAUUSD",
    "kind": "gold",
@@ -4606,28 +4602,41 @@
     "side": "short",
     "state": "WATCH_SELL",
     "pattern": "המשך מגמה ↓",
-    "price": 3644.8,
-    "entry": 3644.8,
-    "stop": 3649.5,
-    "t1": 3637.76,
-    "t2": 3630.73,
+    "price": 3603.7,
+    "entry": 3603.7,
+    "stop": 3609.4,
+    "t1": 3595.09,
+    "t2": 3586.48,
     "rr1": 1.5,
-    "atr": 3.13,
-    "rsi": 41.9,
-    "vwap": 3650.45,
-    "stop_pct": 0.13,
-    "ounces": 2.45,
-    "notional": 8929.76,
-    "margin": 446.49,
-    "risk_dollars": 11.51,
-    "shares": 2.45,
-    "score": 57,
+    "atr": 3.83,
+    "rsi": 30.2,
+    "vwap": 3616.42,
+    "stop_pct": 0.16,
+    "ounces": 2.48,
+    "notional": 8937.18,
+    "margin": 446.86,
+    "risk_dollars": 14.14,
+    "shares": 2.48,
+    "score": 51,
     "news": [],
     "regime_ok": true
    }
   ]
  },
  "calendar": {
+  "2026-12-28": {
+   "pnl": 9.28,
+   "trades": 1,
+   "wins": 1,
+   "losses": 0,
+   "r": 0.36,
+   "tickers": [
+    "XPEV"
+   ],
+   "breaks": 0,
+   "discipline": 100,
+   "status": "green"
+  },
   "2026-12-23": {
    "pnl": -12.1,
    "trades": 1,
@@ -6273,13 +6282,17 @@
   [
    "2026-12-26",
    1278.77
+  ],
+  [
+   "2026-12-28",
+   1277.59
   ]
  ],
  "cooldown": {},
  "game": {
-  "xp": 6815,
+  "xp": 6890,
   "level": 10,
-  "streak": 0,
+  "streak": 1,
   "best_streak": 8,
   "badges": [
    {
@@ -6366,7 +6379,7 @@
    },
    {
     "t": "לסיים את היום ירוק",
-    "done": false,
+    "done": true,
     "xp": 20
    },
    {
@@ -6381,30 +6394,34 @@
    }
   ],
   "boss": {
-   "day": "2026-12-26",
+   "day": "2026-12-28",
    "name": "👹 בוס היום",
-   "target": 102.3,
-   "legend": 255.75,
+   "target": 102.21,
+   "legend": 255.52,
    "done": 0.0,
-   "base": 1278.77,
+   "base": 1277.59,
    "pct": 0,
    "pct_legend": 0,
    "beaten": false,
    "legendary": false
   },
   "level_name": "🌌 מיתולוגי",
-  "xp_this_level": 2038,
+  "xp_this_level": 2113,
   "xp_next_level": 0
  },
  "halts": {
   "daily_stop_hit": false,
   "weekly_stop_hit": false,
-  "day_pnl": 0.0,
-  "week_pnl": -14.76,
-  "daily_limit": -76.73,
-  "weekly_limit": -153.45
+  "day_pnl": 9.28,
+  "week_pnl": 9.28,
+  "daily_limit": -76.66,
+  "weekly_limit": -153.31
  },
  "log": [
+  {
+   "t": "2026-12-28 10:01",
+   "m": "EXIT XPEV x38 @ 9.6252 (time_stop) P/L $+9.28 / +0.36R"
+  },
   {
    "t": "2026-12-23 09:11",
    "m": "EXIT XAUUSD x2.52 @ 3614.6500 (stop) P/L $-12.10 / -1.03R"
@@ -6720,10 +6737,6 @@
   {
    "t": "2026-11-05 23:13",
    "m": "OPEN GOLD SHORT XAUUSD x1.97 @ 4100.7500 stop 4109.5 T1 4087.96"
-  },
-  {
-   "t": "2026-11-05 10:02",
-   "m": "OPEN SWING GRAB x97 @ 3.3617 stop 3.1262 T1 3.8276"
   }
  ],
  "month_open_equity": {
@@ -6738,30 +6751,30 @@
   "spy": 740.23
  },
  "periods": {
-  "day": 0,
-  "week": -14.76,
-  "month": 60.58,
-  "quarter": 51.29,
-  "half": 282.25,
-  "year": 282.25,
-  "two_year": 282.25,
-  "all": 282.25,
-  "all_pct": 28.23
+  "day": 9.28,
+  "week": -5.48,
+  "month": 69.86,
+  "quarter": 60.57,
+  "half": 291.53,
+  "year": 291.53,
+  "two_year": 291.53,
+  "all": 291.53,
+  "all_pct": 29.15
  },
  "rejected": [],
- "updated_utc": "2026-12-26T01:25:32.727667+00:00",
- "updated_israel": "2026-12-26 03:25",
+ "updated_utc": "2026-12-28T08:01:49.659767+00:00",
+ "updated_israel": "2026-12-28 10:01",
  "market": {
   "open": false,
-  "et": "20:25",
-  "il": "03:25"
+  "et": "03:01",
+  "il": "10:01"
  },
  "stats": {
-  "trades": 155,
-  "win_rate": 60.0,
-  "pf": 1.3,
+  "trades": 156,
+  "win_rate": 60.3,
+  "pf": 1.31,
   "avg_r": 0.14,
-  "expectancy": 1.82,
+  "expectancy": 1.87,
   "best": 50.59,
   "worst": -53.04
  },
@@ -6770,8 +6783,8 @@
   "close_all": false
  },
  "day_open": {
-  "date": "2026-12-26",
-  "equity": 1278.77
+  "date": "2026-12-28",
+  "equity": 1277.59
  },
  "universe_view": [
   {
@@ -7852,10 +7865,10 @@
    },
    "desc": "פריצות מעל שיא משמעותי עם ווליום, מגמה ו-RSI. סטופ = ההדוק מבין השפל ל-1.6×ATR. יעדים 2R/3.5R.",
    "today": {
-    "trades": 0,
-    "pnl": 0
+    "trades": 1,
+    "pnl": 9.28
    },
-   "open_now": 1
+   "open_now": 0
   },
   "day": {
    "icon": "⚡",
@@ -7875,10 +7888,10 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 940,
+   "bars": 701,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3644.8,
+   "last_price": 3603.7,
    "signals": 1,
    "today_trades": 0,
    "health": {
@@ -7899,8 +7912,8 @@
    "icon": "🛡️",
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
-   "open": 1,
-   "heat": 36.36,
+   "open": 0,
+   "heat": 0,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
@@ -7911,9 +7924,9 @@
    "icon": "📰",
    "name": "סוכן החדשות",
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
-   "items": 16,
-   "covered": 2,
-   "updated": "2026-12-26 03:25"
+   "items": 12,
+   "covered": 1,
+   "updated": "2026-12-28 10:01"
   }
  },
  "gold_today": {
@@ -7922,10 +7935,10 @@
  },
  "health": {
   "swing": {
-   "n": 13,
-   "exp": -4.1,
-   "pf": 0.47,
-   "avg_r": -0.19,
+   "n": 14,
+   "exp": -3.15,
+   "pf": 0.56,
+   "avg_r": -0.15,
    "status": "warn"
   },
   "gold": {
@@ -8306,48 +8319,6 @@
  ],
  "news": {
   "tickers": {
-   "XPEV": [
-    {
-     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-     "dir": "neu",
-     "tag": null,
-     "sources": 1,
-     "title": "Musk: Tesla Went “From Zero to 2M Cars/Year.” It Has Never Delivered 500,000 in a Quarter. Can Q4 Change That?",
-     "url": "https://www.tikr.com/blog/musk-tesla-went-from-zero-to-2m-cars-year-it-has-never-delivered-500000-in-a-quarter-can-q4-change-that?ref=yahoofinance&tlnk=yf-261224-3mp3hh4j",
-     "src": "TIKR",
-     "time": "2026-12-23 15:33"
-    },
-    {
-     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-     "dir": "neu",
-     "tag": null,
-     "sources": 1,
-     "title": "Li Auto, Xpeng and Nio compared: cash burn, margins and risk",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/li-auto-xpeng-nio-compared-133728951.html",
-     "src": "Investing.com",
-     "time": "2026-12-23 13:37"
-    },
-    {
-     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-     "dir": "neu",
-     "tag": null,
-     "sources": 1,
-     "title": "Electric Vehicles Update - AI Technologies Driving Innovations in Autonomous Driving and Robotics",
-     "url": "https://finance.yahoo.com/technology/ai/articles/electric-vehicles-ai-technologies-driving-123729382.html",
-     "src": "Simply Wall St.",
-     "time": "2026-12-23 12:37"
-    },
-    {
-     "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-     "dir": "neu",
-     "tag": null,
-     "sources": 1,
-     "title": "The Zacks Analyst Blog Highlights Tesla, J&J XPeng and Li Auto",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-072600547.html",
-     "src": "Zacks",
-     "time": "2026-12-23 07:26"
-    }
-   ],
    "NOK": [
     {
      "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
@@ -8393,36 +8364,25 @@
   },
   "market": [
    {
-    "summary": "דיווח חיובי · פיצול מניה · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
-    "tag": "פיצול",
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
     "sources": 1,
-    "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
-    "url": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/",
+    "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+    "url": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/",
     "src": "24/7 Wall St.",
-    "time": "2026-12-25 20:59",
+    "time": "2026-12-27 17:34",
     "about": "שוק"
    },
    {
-    "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
-    "dir": "neg",
-    "tag": null,
+    "summary": "דיווח ניטרלי · עדכון דיבידנד · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": "דיבידנד",
     "sources": 1,
-    "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-    "url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
+    "title": "Jim Cramer Says Reinvesting Dividends Is Where ‘Some Big Money Can Be Made’",
+    "url": "https://247wallst.com/investing/2026/12/27/jim-cramer-says-reinvesting-dividends-is-where-some-big-money-can-be-made/",
     "src": "24/7 Wall St.",
-    "time": "2026-12-25 20:32",
-    "about": "שוק"
-   },
-   {
-    "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
-    "dir": "neg",
-    "tag": null,
-    "sources": 1,
-    "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
-    "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
-    "src": "24/7 Wall St.",
-    "time": "2026-12-25 18:32",
+    "time": "2026-12-27 17:07",
     "about": "שוק"
    },
    {
@@ -8430,10 +8390,21 @@
     "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
-    "url": "https://247wallst.com/personal-finance/2026/12/25/they-quit-work-at-38-in-1991-with-500000-thirty-years-of-retirement-later-they-still-had-about-1-million/",
+    "title": "He Lets an AI Chatbot Talk Him Into Moving His $900,000 401(k) to Cash. Two Years Later He’s $130,000 Behind and Still Waiting for the Market Crash",
+    "url": "https://247wallst.com/personal-finance/2026/12/27/he-lets-an-ai-chatbot-talk-him-into-moving-his-900000-401k-to-cash-two-years-later-hes-130000-behind-and-still-waiting-for-the-market-crash/",
     "src": "24/7 Wall St.",
-    "time": "2026-12-25 16:48",
+    "time": "2026-12-27 13:20",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
+    "url": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/",
+    "src": "Motley Fool",
+    "time": "2026-12-26 20:50",
     "about": "שוק"
    },
    {
@@ -8448,14 +8419,25 @@
     "about": "שוק"
    },
    {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
-    "dir": "pos",
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
     "tag": null,
     "sources": 1,
-    "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
-    "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
-    "src": "MT Newswires",
-    "time": "2026-12-24 17:12",
+    "title": "Billionaire Nelson Peltz’s Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private",
+    "url": "https://247wallst.com/investing/2026/12/26/billionaire-nelson-peltzs-firm-slashed-one-financial-stock-by-83-after-helping-take-a-rival-private/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-26 21:35",
+    "about": "שוק"
+   },
+   {
+    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
+    "dir": "neu",
+    "tag": null,
+    "sources": 1,
+    "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+    "url": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him/",
+    "src": "24/7 Wall St.",
+    "time": "2026-12-26 19:03",
     "about": "שוק"
    },
    {
@@ -8468,19 +8450,8 @@
     "src": "Motley Fool",
     "time": "2026-12-25 14:36",
     "about": "שוק"
-   },
-   {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
-    "tag": null,
-    "sources": 1,
-    "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
-    "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24",
-    "src": "Trefis",
-    "time": "2026-12-24 16:50",
-    "about": "שוק"
    }
   ],
-  "updated": "2026-12-26 03:25"
+  "updated": "2026-12-28 10:01"
  }
 }
