@@ -2,37 +2,22 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 1061.4415169431065,
-  "equity": 1299.9,
-  "realized_pnl": 299.52,
-  "open_pnl": 14.32,
+  "cash": 1302.0599023682078,
+  "equity": 1302.06,
+  "realized_pnl": 316.0,
+  "open_pnl": 0.0,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 29.99,
+  "return_pct": 30.21,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
- "positions": [
+ "positions": [],
+ "closed": [
   {
-   "id": "XAUUSD-1798505252",
-   "kind": "gold",
    "ticker": "XAUUSD",
+   "kind": "gold",
    "side": "long",
-   "sector": "other",
-   "qty": 2.47,
-   "qty_left": 1.24,
-   "entry": 3615.15,
-   "stop": 3622.05,
-   "orig_stop": 3610.5,
-   "t1": 3621.8,
-   "t2": 3628.59,
-   "opened": "2026-12-29T02:47:32.390932+02:00",
-   "opened_day": "2026-12-29",
-   "risk_open": 5.77,
-   "fees": 0.0,
-   "half_done": true,
-   "be_moved": true,
-   "score": 56,
    "pattern": "פולבק לגל",
    "snap": {
     "rsi": 54.5,
@@ -42,11 +27,22 @@
     "regime_ok": true,
     "notional": 8929.05
    },
-   "last": 3626.7,
-   "margin": 446.47
-  }
- ],
- "closed": [
+   "stop": 3610.5,
+   "t1": 3621.8,
+   "t2": 3628.59,
+   "fees": 0.0,
+   "qty": 1.24,
+   "entry": 3615.15,
+   "exit": 3628.44,
+   "pnl": 16.48,
+   "r": 1.43,
+   "reason": "T2",
+   "opened": "2026-12-29T02:47:32.390932+02:00",
+   "closed": "2026-12-29T10:34:35.283300+02:00",
+   "day": "2026-12-29",
+   "held_days": 0,
+   "followed_rules": true
+  },
   {
    "ticker": "XAUUSD",
    "kind": "gold",
@@ -4657,15 +4653,41 @@
    }
   ],
   "day": [],
-  "gold": []
+  "gold": [
+   {
+    "kind": "gold",
+    "ticker": "XAUUSD",
+    "side": "long",
+    "state": "BUY_NOW",
+    "pattern": "חציית ממוצעים",
+    "price": 3633.6,
+    "entry": 3633.6,
+    "stop": 3628.4,
+    "t1": 3641.44,
+    "t2": 3649.29,
+    "rr1": 1.5,
+    "atr": 3.49,
+    "rsi": 61.0,
+    "vwap": 3627.95,
+    "stop_pct": 0.14,
+    "ounces": 2.5,
+    "notional": 9084.0,
+    "margin": 454.2,
+    "risk_dollars": 13.0,
+    "shares": 2.5,
+    "score": 63,
+    "news": [],
+    "regime_ok": true
+   }
+  ]
  },
  "calendar": {
   "2026-12-29": {
-   "pnl": 8.0,
-   "trades": 1,
-   "wins": 1,
+   "pnl": 24.48,
+   "trades": 2,
+   "wins": 2,
    "losses": 0,
-   "r": 0.7,
+   "r": 2.13,
    "tickers": [
     "XAUUSD"
    ],
@@ -6338,14 +6360,14 @@
   ],
   [
    "2026-12-29",
-   1299.9
+   1302.06
   ]
  ],
  "cooldown": {
   "XAUUSD": 1
  },
  "game": {
-  "xp": 6965,
+  "xp": 7005,
   "level": 10,
   "streak": 2,
   "best_streak": 8,
@@ -6453,26 +6475,30 @@
    "name": "👹 בוס היום",
    "target": 102.21,
    "legend": 255.52,
-   "done": 22.31,
+   "done": 24.47,
    "base": 1277.59,
-   "pct": 22,
-   "pct_legend": 9,
+   "pct": 24,
+   "pct_legend": 10,
    "beaten": false,
    "legendary": false
   },
   "level_name": "🌌 מיתולוגי",
-  "xp_this_level": 2188,
+  "xp_this_level": 2228,
   "xp_next_level": 0
  },
  "halts": {
   "daily_stop_hit": false,
   "weekly_stop_hit": false,
-  "day_pnl": 8.0,
-  "week_pnl": 17.28,
-  "daily_limit": -77.99,
-  "weekly_limit": -155.99
+  "day_pnl": 24.48,
+  "week_pnl": 33.76,
+  "daily_limit": -78.12,
+  "weekly_limit": -156.25
  },
  "log": [
+  {
+   "t": "2026-12-29 10:34",
+   "m": "EXIT XAUUSD x1.24 @ 3628.4400 (T2) P/L $+16.48 / +1.43R"
+  },
   {
    "t": "2026-12-29 10:17",
    "m": "BE XAUUSD stop -> breakeven 3615.15"
@@ -6788,10 +6814,6 @@
   {
    "t": "2026-11-06 10:07",
    "m": "OPEN GOLD XAUUSD x2.05 @ 4064.9500 stop 4056.9 T1 4076.65"
-  },
-  {
-   "t": "2026-11-06 03:40",
-   "m": "EXIT XAUUSD x0.99 @ 4075.1700 (T2) P/L $+25.32 / +1.47R"
   }
  ],
  "month_open_equity": {
@@ -6806,30 +6828,36 @@
   "spy": 738.58
  },
  "periods": {
-  "day": 8.0,
-  "week": 18.62,
-  "month": 77.86,
-  "quarter": 88.96,
-  "half": 299.53,
-  "year": 299.53,
-  "two_year": 299.53,
-  "all": 299.53,
-  "all_pct": 29.95
+  "day": 24.48,
+  "week": 35.1,
+  "month": 94.34,
+  "quarter": 105.44,
+  "half": 316.01,
+  "year": 316.01,
+  "two_year": 316.01,
+  "all": 316.01,
+  "all_pct": 31.6
  },
- "rejected": [],
- "updated_utc": "2026-12-29T08:17:12.222268+00:00",
- "updated_israel": "2026-12-29 10:17",
+ "rejected": [
+  {
+   "ticker": "XAUUSD",
+   "kind": "gold",
+   "why": "cooldown_after_loss"
+  }
+ ],
+ "updated_utc": "2026-12-29T08:34:35.283300+00:00",
+ "updated_israel": "2026-12-29 10:34",
  "market": {
   "open": false,
-  "et": "03:17",
-  "il": "10:17"
+  "et": "03:34",
+  "il": "10:34"
  },
  "stats": {
-  "trades": 157,
-  "win_rate": 60.5,
-  "pf": 1.32,
-  "avg_r": 0.14,
-  "expectancy": 1.91,
+  "trades": 158,
+  "win_rate": 60.8,
+  "pf": 1.34,
+  "avg_r": 0.15,
+  "expectancy": 2.0,
   "best": 50.59,
   "worst": -53.04
  },
@@ -7943,36 +7971,36 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 704,
+   "bars": 707,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3626.7,
-   "signals": 0,
+   "last_price": 3633.6,
+   "signals": 1,
    "today_trades": 1,
    "health": {
     "n": 20,
-    "exp": 3.61,
-    "pf": 1.4,
-    "avg_r": 0.14,
+    "exp": 5.05,
+    "pf": 1.64,
+    "avg_r": 0.23,
     "status": "ok"
    },
    "desc": "4 תבניות: חציית ממוצעים / פולבק לגל / החזרת VWAP / פריצת טווח — לשני הכיוונים. סטופ 1.5×ATR, יעדים 1.5R/3R.",
    "today": {
-    "trades": 1,
-    "pnl": 8.0
+    "trades": 2,
+    "pnl": 24.48
    },
-   "open_now": 1
+   "open_now": 0
   },
   "guard": {
    "icon": "🛡️",
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
-   "open": 1,
-   "heat": 5.77,
+   "open": 0,
+   "heat": 0,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
-    "blocked": 0
+    "blocked": 1
    }
   },
   "news": {
@@ -7981,7 +8009,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 12,
    "covered": 1,
-   "updated": "2026-12-29 10:17"
+   "updated": "2026-12-29 10:34"
   }
  },
  "gold_today": {
@@ -7998,9 +8026,9 @@
   },
   "gold": {
    "n": 20,
-   "exp": 5.05,
+   "exp": 5.08,
    "pf": 1.64,
-   "avg_r": 0.23,
+   "avg_r": 0.26,
    "status": "ok"
   },
   "day": {
@@ -8507,6 +8535,6 @@
     "about": "זהב"
    }
   ],
-  "updated": "2026-12-29 10:17"
+  "updated": "2026-12-29 10:34"
  }
 }
