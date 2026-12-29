@@ -2,13 +2,13 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 831.1153023682077,
-  "equity": 1278.2,
-  "realized_pnl": 291.53,
-  "open_pnl": 0.62,
+  "cash": 1061.4415169431065,
+  "equity": 1299.9,
+  "realized_pnl": 299.52,
+  "open_pnl": 14.32,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 27.82,
+  "return_pct": 29.99,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
@@ -20,18 +20,18 @@
    "side": "long",
    "sector": "other",
    "qty": 2.47,
-   "qty_left": 2.47,
+   "qty_left": 1.24,
    "entry": 3615.15,
-   "stop": 3610.5,
+   "stop": 3622.05,
    "orig_stop": 3610.5,
    "t1": 3621.8,
    "t2": 3628.59,
    "opened": "2026-12-29T02:47:32.390932+02:00",
    "opened_day": "2026-12-29",
-   "risk_open": 12.1,
+   "risk_open": 5.77,
    "fees": 0.0,
-   "half_done": false,
-   "be_moved": false,
+   "half_done": true,
+   "be_moved": true,
    "score": 56,
    "pattern": "פולבק לגל",
    "snap": {
@@ -42,11 +42,40 @@
     "regime_ok": true,
     "notional": 8929.05
    },
-   "last": 3615.3999,
+   "last": 3626.7,
    "margin": 446.47
   }
  ],
  "closed": [
+  {
+   "ticker": "XAUUSD",
+   "kind": "gold",
+   "side": "long",
+   "pattern": "פולבק לגל",
+   "snap": {
+    "rsi": 54.5,
+    "rvol": null,
+    "score": 56,
+    "stop_pct": 0.13,
+    "regime_ok": true,
+    "notional": 8929.05
+   },
+   "stop": 3610.5,
+   "t1": 3621.8,
+   "t2": 3628.59,
+   "fees": 0.0,
+   "qty": 1.23,
+   "entry": 3615.15,
+   "exit": 3621.65,
+   "pnl": 8.0,
+   "r": 0.7,
+   "reason": "T1_half",
+   "opened": "2026-12-29T02:47:32.390932+02:00",
+   "closed": "2026-12-29T10:17:12.222268+02:00",
+   "day": "2026-12-29",
+   "held_days": 0,
+   "followed_rules": true
+  },
   {
    "ticker": "XPEV",
    "kind": "swing",
@@ -4586,9 +4615,9 @@
     "pivot_high": 8.43,
     "rvol": 0.7,
     "above_ma50_pct": 1.67,
-    "shares": 51,
-    "notional": 429.93,
-    "risk_dollars": 25.43,
+    "shares": 52,
+    "notional": 438.36,
+    "risk_dollars": 25.93,
     "risk_pct_actual": 1.99,
     "stretch_target": 10.12,
     "score": 77,
@@ -4631,6 +4660,19 @@
   "gold": []
  },
  "calendar": {
+  "2026-12-29": {
+   "pnl": 8.0,
+   "trades": 1,
+   "wins": 1,
+   "losses": 0,
+   "r": 0.7,
+   "tickers": [
+    "XAUUSD"
+   ],
+   "breaks": 0,
+   "discipline": 100,
+   "status": "green"
+  },
   "2026-12-28": {
    "pnl": 9.28,
    "trades": 1,
@@ -6296,14 +6338,16 @@
   ],
   [
    "2026-12-29",
-   1278.2
+   1299.9
   ]
  ],
- "cooldown": {},
+ "cooldown": {
+  "XAUUSD": 1
+ },
  "game": {
-  "xp": 6890,
+  "xp": 6965,
   "level": 10,
-  "streak": 1,
+  "streak": 2,
   "best_streak": 8,
   "badges": [
    {
@@ -6390,7 +6434,7 @@
    },
    {
     "t": "לסיים את היום ירוק",
-    "done": false,
+    "done": true,
     "xp": 20
    },
    {
@@ -6409,26 +6453,34 @@
    "name": "👹 בוס היום",
    "target": 102.21,
    "legend": 255.52,
-   "done": 0.61,
+   "done": 22.31,
    "base": 1277.59,
-   "pct": 1,
-   "pct_legend": 0,
+   "pct": 22,
+   "pct_legend": 9,
    "beaten": false,
    "legendary": false
   },
   "level_name": "🌌 מיתולוגי",
-  "xp_this_level": 2113,
+  "xp_this_level": 2188,
   "xp_next_level": 0
  },
  "halts": {
   "daily_stop_hit": false,
   "weekly_stop_hit": false,
-  "day_pnl": 0.0,
-  "week_pnl": 9.28,
-  "daily_limit": -76.69,
-  "weekly_limit": -153.38
+  "day_pnl": 8.0,
+  "week_pnl": 17.28,
+  "daily_limit": -77.99,
+  "weekly_limit": -155.99
  },
  "log": [
+  {
+   "t": "2026-12-29 10:17",
+   "m": "BE XAUUSD stop -> breakeven 3615.15"
+  },
+  {
+   "t": "2026-12-29 10:17",
+   "m": "EXIT XAUUSD x1.23 @ 3621.6500 (T1_half) P/L $+8.00 / +0.70R"
+  },
   {
    "t": "2026-12-29 02:47",
    "m": "OPEN GOLD XAUUSD x2.47 @ 3615.1500 stop 3610.5 T1 3621.8"
@@ -6740,14 +6792,6 @@
   {
    "t": "2026-11-06 03:40",
    "m": "EXIT XAUUSD x0.99 @ 4075.1700 (T2) P/L $+25.32 / +1.47R"
-  },
-  {
-   "t": "2026-11-06 03:40",
-   "m": "BE XAUUSD stop -> breakeven 4100.75"
-  },
-  {
-   "t": "2026-11-06 03:40",
-   "m": "EXIT XAUUSD x0.98 @ 4088.1100 (T1_half) P/L $+12.39 / +0.72R"
   }
  ],
  "month_open_equity": {
@@ -6762,30 +6806,30 @@
   "spy": 738.58
  },
  "periods": {
-  "day": 0,
-  "week": 10.62,
-  "month": 69.86,
-  "quarter": 80.96,
-  "half": 291.53,
-  "year": 291.53,
-  "two_year": 291.53,
-  "all": 291.53,
-  "all_pct": 29.15
+  "day": 8.0,
+  "week": 18.62,
+  "month": 77.86,
+  "quarter": 88.96,
+  "half": 299.53,
+  "year": 299.53,
+  "two_year": 299.53,
+  "all": 299.53,
+  "all_pct": 29.95
  },
  "rejected": [],
- "updated_utc": "2026-12-29T03:48:16.045902+00:00",
- "updated_israel": "2026-12-29 05:48",
+ "updated_utc": "2026-12-29T08:17:12.222268+00:00",
+ "updated_israel": "2026-12-29 10:17",
  "market": {
   "open": false,
-  "et": "22:48",
-  "il": "05:48"
+  "et": "03:17",
+  "il": "10:17"
  },
  "stats": {
-  "trades": 156,
-  "win_rate": 60.3,
-  "pf": 1.31,
+  "trades": 157,
+  "win_rate": 60.5,
+  "pf": 1.32,
   "avg_r": 0.14,
-  "expectancy": 1.87,
+  "expectancy": 1.91,
   "best": 50.59,
   "worst": -53.04
  },
@@ -7899,10 +7943,10 @@
    "icon": "🪙",
    "name": "סוכן הזהב",
    "domain": "XAUUSD · 5 דק' · קנייה+מכירה · עד 8/יום",
-   "bars": 926,
+   "bars": 704,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3615.4,
+   "last_price": 3626.7,
    "signals": 0,
    "today_trades": 1,
    "health": {
@@ -7914,8 +7958,8 @@
    },
    "desc": "4 תבניות: חציית ממוצעים / פולבק לגל / החזרת VWAP / פריצת טווח — לשני הכיוונים. סטופ 1.5×ATR, יעדים 1.5R/3R.",
    "today": {
-    "trades": 0,
-    "pnl": 0
+    "trades": 1,
+    "pnl": 8.0
    },
    "open_now": 1
   },
@@ -7924,7 +7968,7 @@
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
    "open": 1,
-   "heat": 12.1,
+   "heat": 5.77,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
@@ -7937,7 +7981,7 @@
    "domain": "יאהו פייננס · איתותים + פוזיציות + שוק · כל סריקה",
    "items": 12,
    "covered": 1,
-   "updated": "2026-12-29 05:48"
+   "updated": "2026-12-29 10:17"
   }
  },
  "gold_today": {
@@ -7954,9 +7998,9 @@
   },
   "gold": {
    "n": 20,
-   "exp": 3.61,
-   "pf": 1.4,
-   "avg_r": 0.14,
+   "exp": 5.05,
+   "pf": 1.64,
+   "avg_r": 0.23,
    "status": "ok"
   },
   "day": {
@@ -8441,28 +8485,28 @@
     "about": "שוק"
    },
    {
-    "summary": "דיווח חיובי · מקור יחיד — לקחת בזהירות",
+    "summary": "דיווח חיובי · אנליסט העלה המלצה — רוח גבית לטווח הקצר · מקור יחיד — לקחת בזהירות",
     "dir": "pos",
-    "tag": null,
+    "tag": "העלאת המלצה",
     "sources": 1,
-    "title": "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-amid-geopolitical-021935503.html",
-    "src": "Investing.com",
-    "time": "2026-12-29 02:19",
+    "title": "Bitcoin Could Be Near The End Of Crypto Winter, But A Quantum Upgrade May Be Its Next Catalyst, Says VanEck’s Matthew Sigel",
+    "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-catalyst-2023-banking-crisis-vaneck-matthew-sigel/cNdwmgsRaO4",
+    "src": "Stocktwits",
+    "time": "2026-12-29 07:35",
     "about": "זהב"
    },
    {
-    "summary": "דיווח ניטרלי · מקור יחיד — לקחת בזהירות",
-    "dir": "neu",
+    "summary": "דיווח שלילי · מקור יחיד — לקחת בזהירות",
+    "dir": "neg",
     "tag": null,
     "sources": 1,
-    "title": "Why 10-year yields and gold are ignoring the Cuba strikes",
-    "url": "https://finance.yahoo.com/video/why-10-year-yields-and-gold-are-ignoring-the-cuba-strikes-180141185.html",
-    "src": "Yahoo Finance Video",
-    "time": "2026-12-28 18:01",
+    "title": "India's gold-loan borrowers face margin calls as gold slides",
+    "url": "http://www.intellinews.com/indias-gold-loan-borrowers-face-margin-calls-as-gold-slides/",
+    "src": "IntelliNews",
+    "time": "2026-12-29 04:36",
     "about": "זהב"
    }
   ],
-  "updated": "2026-12-29 05:48"
+  "updated": "2026-12-29 10:17"
  }
 }
