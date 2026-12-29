@@ -2,17 +2,50 @@
  "version": "4.2",
  "wallet": {
   "start": 1000.0,
-  "cash": 1277.5863273682078,
-  "equity": 1277.59,
+  "cash": 831.1153023682077,
+  "equity": 1277.21,
   "realized_pnl": 291.53,
-  "open_pnl": 0.0,
+  "open_pnl": -0.37,
   "peak_equity": 1333.94,
   "max_dd_pct": -12.41,
-  "return_pct": 27.76,
+  "return_pct": 27.72,
   "name": "UHTA"
  },
  "risk_pct": 0.04,
- "positions": [],
+ "positions": [
+  {
+   "id": "XAUUSD-1798505252",
+   "kind": "gold",
+   "ticker": "XAUUSD",
+   "side": "long",
+   "sector": "other",
+   "qty": 2.47,
+   "qty_left": 2.47,
+   "entry": 3615.15,
+   "stop": 3610.5,
+   "orig_stop": 3610.5,
+   "t1": 3621.8,
+   "t2": 3628.59,
+   "opened": "2026-12-29T02:47:32.390932+02:00",
+   "opened_day": "2026-12-29",
+   "risk_open": 11.12,
+   "fees": 0.0,
+   "half_done": false,
+   "be_moved": false,
+   "score": 56,
+   "pattern": "פולבק לגל",
+   "snap": {
+    "rsi": 54.5,
+    "rvol": null,
+    "score": 56,
+    "stop_pct": 0.13,
+    "regime_ok": true,
+    "notional": 8929.05
+   },
+   "last": 3615.0,
+   "margin": 446.47
+  }
+ ],
  "closed": [
   {
    "ticker": "XPEV",
@@ -4600,24 +4633,24 @@
     "kind": "gold",
     "ticker": "XAUUSD",
     "side": "long",
-    "state": "WATCH_BUY",
-    "pattern": "המשך מגמה",
-    "price": 3614.0,
-    "entry": 3614.0,
-    "stop": 3609.8,
-    "t1": 3620.27,
-    "t2": 3626.53,
+    "state": "BUY_NOW",
+    "pattern": "פולבק לגל",
+    "price": 3615.0,
+    "entry": 3615.0,
+    "stop": 3610.5,
+    "t1": 3621.8,
+    "t2": 3628.59,
     "rr1": 1.5,
-    "atr": 2.78,
-    "rsi": 52.8,
-    "vwap": 3607.61,
-    "stop_pct": 0.12,
+    "atr": 3.02,
+    "rsi": 54.5,
+    "vwap": 3607.27,
+    "stop_pct": 0.13,
     "ounces": 2.47,
-    "notional": 8926.58,
-    "margin": 446.33,
-    "risk_dollars": 10.37,
+    "notional": 8929.05,
+    "margin": 446.45,
+    "risk_dollars": 11.12,
     "shares": 2.47,
-    "score": 51,
+    "score": 56,
     "news": [],
     "regime_ok": true
    }
@@ -6289,7 +6322,7 @@
   ],
   [
    "2026-12-29",
-   1277.59
+   1277.21
   ]
  ],
  "cooldown": {},
@@ -6402,7 +6435,7 @@
    "name": "👹 בוס היום",
    "target": 102.21,
    "legend": 255.52,
-   "done": 0.0,
+   "done": -0.38,
    "base": 1277.59,
    "pct": 0,
    "pct_legend": 0,
@@ -6418,10 +6451,14 @@
   "weekly_stop_hit": false,
   "day_pnl": 0.0,
   "week_pnl": 9.28,
-  "daily_limit": -76.66,
-  "weekly_limit": -153.31
+  "daily_limit": -76.63,
+  "weekly_limit": -153.27
  },
  "log": [
+  {
+   "t": "2026-12-29 02:47",
+   "m": "OPEN GOLD XAUUSD x2.47 @ 3615.1500 stop 3610.5 T1 3621.8"
+  },
   {
    "t": "2026-12-28 10:01",
    "m": "EXIT XPEV x38 @ 9.6252 (time_stop) P/L $+9.28 / +0.36R"
@@ -6737,10 +6774,6 @@
   {
    "t": "2026-11-06 03:40",
    "m": "EXIT XAUUSD x0.98 @ 4088.1100 (T1_half) P/L $+12.39 / +0.72R"
-  },
-  {
-   "t": "2026-11-05 23:13",
-   "m": "OPEN GOLD SHORT XAUUSD x1.97 @ 4100.7500 stop 4109.5 T1 4087.96"
   }
  ],
  "month_open_equity": {
@@ -6766,12 +6799,12 @@
   "all_pct": 29.15
  },
  "rejected": [],
- "updated_utc": "2026-12-29T00:46:52.369914+00:00",
- "updated_israel": "2026-12-29 02:46",
+ "updated_utc": "2026-12-29T00:47:32.390932+00:00",
+ "updated_israel": "2026-12-29 02:47",
  "market": {
   "open": false,
-  "et": "19:46",
-  "il": "02:46"
+  "et": "19:47",
+  "il": "02:47"
  },
  "stats": {
   "trades": 156,
@@ -7556,7 +7589,9 @@
   {
    "t": "V",
    "sec": "premium",
-   "state": "no_data"
+   "px": 447.08,
+   "trend": 5.9,
+   "state": "premium"
   },
   {
    "t": "MA",
@@ -7893,9 +7928,9 @@
    "bars": 890,
    "scanned": true,
    "source": "GC=F",
-   "last_price": 3614.0,
+   "last_price": 3615.0,
    "signals": 1,
-   "today_trades": 0,
+   "today_trades": 1,
    "health": {
     "n": 20,
     "exp": 3.61,
@@ -7908,14 +7943,14 @@
     "trades": 0,
     "pnl": 0
    },
-   "open_now": 0
+   "open_now": 1
   },
   "guard": {
    "icon": "🛡️",
    "name": "שומר הסיכון",
    "domain": "כל עסקה עוברת דרכו",
-   "open": 0,
-   "heat": 0,
+   "open": 1,
+   "heat": 11.12,
    "halt": false,
    "desc": "תקרות: 4 פוזיציות מניות (זהב נספר בנפרד), עד 2 לסקטור, heat 14%, עצירה יומית/שבועית, R:R≥1.5, מכסת זהב יומית.",
    "today": {
@@ -7932,7 +7967,7 @@
   }
  },
  "gold_today": {
-  "date": "2026-12-23",
+  "date": "2026-12-29",
   "count": 1
  },
  "health": {
